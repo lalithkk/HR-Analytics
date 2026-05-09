@@ -1,0 +1,8 @@
+Feature,Chi2,p-value,df,Significant,Strength
+OverTime,87.56,0.0,1,YES,Strong
+JobRole,86.19,0.0,8,YES,Strong
+MaritalStatus,46.16,0.0,2,YES,Strong
+BusinessTravel,24.18,6e-06,2,YES,Strong
+EducationField,16.02,0.006774,5,YES,Moderate
+Department,10.8,0.004526,2,YES,Moderate
+Gender,1.12,0.290572,1,NO,Weak

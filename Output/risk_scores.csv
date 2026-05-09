@@ -1,0 +1,1471 @@
+EmployeeNumber,Department,JobRole,MonthlyIncome,Age,OverTime,YearsAtCompany,BusinessTravel,Attrition,RiskScore,RiskTier,EngagementScore,EngagementTier
+1,Sales,Sales Executive,5993,41,Yes,6,Travel_Rarely,Yes,64.34774283115516,Medium,2.5,Medium
+2,Research & Development,Research Scientist,5130,49,No,10,Travel_Frequently,No,40.48386710708986,Medium,2.5,Medium
+4,Research & Development,Laboratory Technician,2090,37,Yes,0,Travel_Rarely,Yes,80.84960984250085,High,3.0,Medium
+5,Research & Development,Research Scientist,2909,33,Yes,8,Travel_Frequently,No,67.95322897218632,High,3.25,High
+7,Research & Development,Laboratory Technician,3468,27,No,2,Travel_Rarely,No,48.49004260615635,Medium,2.25,Low
+8,Research & Development,Laboratory Technician,3068,32,No,7,Travel_Frequently,No,37.74390827708364,Medium,3.25,High
+10,Research & Development,Laboratory Technician,2670,59,Yes,1,Travel_Rarely,No,80.72241371056538,High,2.5,Medium
+11,Research & Development,Laboratory Technician,2693,30,No,1,Travel_Rarely,No,45.23758916175978,Medium,3.25,High
+12,Research & Development,Manufacturing Director,9526,38,No,9,Travel_Frequently,No,31.06024701996266,Low,3.0,Medium
+13,Research & Development,Healthcare Representative,5237,36,No,7,Travel_Rarely,No,33.52482167648044,Low,2.75,Medium
+14,Research & Development,Laboratory Technician,2426,35,No,5,Travel_Rarely,No,39.043635406194646,Medium,2.5,Medium
+15,Research & Development,Laboratory Technician,4193,29,Yes,9,Travel_Rarely,No,63.08104744123702,Medium,3.0,Medium
+16,Research & Development,Research Scientist,2911,31,No,5,Travel_Rarely,No,40.223323280195316,Medium,2.25,Low
+18,Research & Development,Laboratory Technician,2661,34,No,2,Travel_Rarely,No,44.09789841543396,Medium,3.0,Medium
+19,Research & Development,Laboratory Technician,2028,28,Yes,4,Travel_Rarely,Yes,70.74941356694912,High,2.75,Medium
+20,Research & Development,Manufacturing Director,9980,29,No,10,Travel_Rarely,No,29.098927665278378,Low,2.5,Medium
+21,Research & Development,Research Scientist,3298,32,Yes,6,Travel_Rarely,No,69.71384460720954,High,2.25,Low
+22,Research & Development,Laboratory Technician,2935,22,Yes,1,Non-Travel,No,68.10081861266696,High,3.5,High
+23,Sales,Manager,15427,53,No,25,Travel_Rarely,No,21.92804825506248,Low,2.5,Medium
+24,Research & Development,Research Scientist,3944,38,Yes,3,Travel_Rarely,No,65.77248791229835,High,3.5,High
+26,Research & Development,Manufacturing Director,4011,24,No,4,Non-Travel,No,34.95701086696348,Low,2.5,Medium
+27,Sales,Sales Representative,3407,36,No,5,Travel_Rarely,Yes,39.57034803006367,Medium,2.25,Low
+28,Research & Development,Research Director,11994,34,No,12,Travel_Rarely,No,28.26571401215951,Low,2.25,Low
+30,Research & Development,Research Scientist,1232,21,No,0,Travel_Rarely,No,50.16096988845804,Medium,3.25,High
+31,Research & Development,Research Scientist,2960,34,No,4,Travel_Rarely,Yes,43.158815644597645,Medium,2.25,Low
+32,Research & Development,Manager,19094,53,No,14,Travel_Rarely,No,15.282325625927523,Low,2.75,Medium
+33,Research & Development,Research Scientist,3919,32,Yes,10,Travel_Frequently,Yes,77.53267269854948,High,1.75,Low
+35,Sales,Sales Executive,6825,42,No,9,Travel_Rarely,No,31.434247690171862,Low,2.75,Medium
+36,Research & Development,Healthcare Representative,10248,44,No,22,Travel_Rarely,No,28.746110393029827,Low,2.5,Medium
+38,Sales,Manager,18947,46,No,2,Travel_Rarely,No,29.930393987266022,Low,2.0,Low
+39,Research & Development,Laboratory Technician,2496,33,No,1,Travel_Rarely,No,45.49693618650964,Medium,3.25,High
+40,Research & Development,Healthcare Representative,6465,44,Yes,4,Travel_Rarely,No,57.63545406673369,Medium,3.75,High
+41,Research & Development,Laboratory Technician,2206,30,No,10,Travel_Rarely,No,35.696897888841015,Medium,3.0,Medium
+42,Sales,Sales Representative,2086,39,No,1,Travel_Rarely,Yes,42.400330317391926,Medium,3.75,High
+45,Research & Development,Research Scientist,2293,24,Yes,2,Travel_Rarely,Yes,76.40054574177798,High,2.75,Medium
+46,Research & Development,Research Scientist,2645,43,No,5,Travel_Rarely,No,33.30078031499832,Low,3.25,High
+47,Sales,Sales Representative,2683,50,Yes,3,Travel_Rarely,Yes,76.52348125807842,High,2.25,Low
+49,Sales,Sales Representative,2014,35,No,2,Travel_Rarely,No,41.31329886543157,Medium,3.5,High
+51,Research & Development,Research Scientist,3419,36,Yes,1,Travel_Rarely,No,81.55455024175404,High,2.25,Low
+52,Sales,Sales Executive,5376,33,No,5,Travel_Frequently,No,38.341830628560494,Medium,2.75,Medium
+53,Research & Development,Laboratory Technician,1951,35,No,1,Travel_Rarely,No,46.214419072238975,Medium,3.25,High
+54,Research & Development,Laboratory Technician,2341,27,No,1,Travel_Rarely,No,49.33735458853942,Medium,2.75,Medium
+55,Research & Development,Laboratory Technician,2293,26,No,1,Travel_Rarely,Yes,56.67327301450524,Medium,1.75,Low
+56,Sales,Sales Executive,8726,27,No,9,Travel_Frequently,No,30.295251089089952,Low,3.25,High
+57,Research & Development,Laboratory Technician,4011,30,No,12,Travel_Frequently,No,36.50246541241802,Medium,3.25,High
+58,Research & Development,Research Director,19545,41,No,22,Travel_Rarely,Yes,14.688592081957013,Low,2.75,Medium
+60,Sales,Sales Executive,4568,34,No,9,Non-Travel,No,29.40554837474269,Low,2.75,Medium
+61,Research & Development,Research Scientist,3022,37,No,1,Travel_Rarely,No,50.25901192014936,Medium,2.5,Medium
+62,Sales,Sales Executive,5772,46,Yes,9,Travel_Frequently,No,67.82050361434247,High,2.75,Medium
+63,Research & Development,Laboratory Technician,2269,35,No,1,Travel_Rarely,No,42.15941404566997,Medium,3.75,High
+64,Research & Development,Laboratory Technician,5381,48,Yes,1,Travel_Rarely,Yes,78.97161185312844,High,2.25,Low
+65,Research & Development,Laboratory Technician,3441,28,Yes,2,Travel_Rarely,Yes,74.88922399348941,High,2.75,Medium
+68,Sales,Sales Executive,5454,44,Yes,4,Travel_Rarely,No,71.6936904590933,High,2.0,Low
+70,Research & Development,Healthcare Representative,9884,35,Yes,4,Non-Travel,No,59.0434917899373,Medium,2.25,Low
+72,Sales,Sales Executive,4157,26,Yes,2,Travel_Rarely,No,73.94662262434775,High,2.75,Medium
+73,Research & Development,Research Director,13458,33,Yes,15,Travel_Frequently,No,57.7020202020202,Medium,2.75,Medium
+74,Sales,Sales Executive,9069,35,No,9,Travel_Frequently,No,38.93460673081526,Medium,2.0,Low
+75,Research & Development,Laboratory Technician,4014,35,Yes,2,Travel_Rarely,No,75.95306141988607,High,2.5,Medium
+76,Research & Development,Laboratory Technician,5915,31,No,7,Travel_Rarely,No,28.995883000622335,Low,3.25,High
+77,Research & Development,Manufacturing Director,5993,37,No,7,Travel_Rarely,No,34.34774283115515,Low,2.5,Medium
+78,Research & Development,Manufacturing Director,6162,32,Yes,9,Travel_Rarely,No,62.307075494279296,Medium,2.75,Medium
+79,Research & Development,Laboratory Technician,2406,38,No,10,Travel_Frequently,No,36.79723778065011,Medium,3.5,High
+80,Research & Development,Research Director,18740,50,Yes,27,Travel_Rarely,No,49.384724017425434,Medium,2.25,Low
+81,Sales,Sales Executive,7637,59,No,21,Travel_Rarely,No,37.637991287280386,Medium,1.75,Low
+83,Research & Development,Healthcare Representative,10096,36,No,17,Travel_Rarely,No,25.30985207525492,Low,3.0,Medium
+84,Research & Development,Manager,14756,55,Yes,5,Travel_Rarely,No,47.356862463497535,Medium,3.25,High
+85,Research & Development,Manufacturing Director,6499,36,No,6,Travel_Frequently,No,40.49978457561396,Medium,2.25,Low
+86,Research & Development,Research Scientist,9724,45,No,1,Travel_Rarely,No,43.25412896739911,Medium,2.25,Low
+88,Research & Development,Research Scientist,2194,35,No,3,Travel_Frequently,No,53.98542294987793,Medium,2.0,Low
+90,Research & Development,Research Scientist,3388,36,Yes,1,Travel_Rarely,Yes,77.95899755852363,High,2.75,Medium
+91,Sales,Sales Executive,5473,59,No,4,Travel_Frequently,No,46.66867729426971,Medium,2.0,Low
+94,Research & Development,Research Scientist,2703,29,No,5,Travel_Rarely,No,36.86078797453205,Medium,2.75,Medium
+95,Research & Development,Research Scientist,2501,31,No,1,Travel_Rarely,No,49.1267174110776,Medium,2.75,Medium
+96,Research & Development,Research Scientist,6220,32,No,10,Travel_Rarely,No,34.04890133563119,Low,2.5,Medium
+97,Research & Development,Laboratory Technician,3038,36,No,1,Travel_Rarely,No,44.78340274785773,Medium,3.25,High
+98,Research & Development,Manufacturing Director,4424,31,No,11,Travel_Rarely,No,30.958758198094692,Low,3.25,High
+100,Sales,Sales Executive,4312,35,No,15,Travel_Rarely,No,38.37893149504524,Medium,2.25,Low
+101,Research & Development,Research Director,13245,45,Yes,0,Travel_Rarely,No,66.16424912633444,High,3.0,Medium
+102,Research & Development,Research Director,13664,37,No,5,Travel_Rarely,No,22.43082483603811,Low,2.75,Medium
+103,Human Resources,Human Resources,5021,46,Yes,4,Travel_Rarely,No,68.62736368423573,High,2.5,Medium
+104,Research & Development,Laboratory Technician,5126,30,Yes,10,Travel_Rarely,No,61.852769400162764,Medium,3.0,Medium
+105,Research & Development,Research Scientist,2859,35,No,6,Travel_Rarely,No,38.47359854468859,Medium,2.5,Medium
+106,Sales,Sales Executive,10239,55,No,1,Travel_Rarely,No,38.939776916080234,Medium,2.75,Medium
+107,Research & Development,Research Scientist,5329,38,Yes,13,Non-Travel,No,60.22188711762172,Medium,2.5,Medium
+110,Research & Development,Manufacturing Director,4325,34,No,5,Travel_Rarely,No,38.361817224376466,Medium,2.25,Low
+112,Research & Development,Manufacturing Director,7260,56,No,6,Travel_Rarely,No,30.86157786394753,Low,2.75,Medium
+113,Sales,Sales Representative,2322,23,No,0,Travel_Rarely,No,54.180549571544844,Medium,2.5,Medium
+116,Research & Development,Laboratory Technician,2075,51,No,4,Travel_Rarely,No,35.23299344152424,Medium,3.5,High
+117,Research & Development,Healthcare Representative,4152,30,No,11,Travel_Rarely,No,33.13502321796161,Low,3.0,Medium
+118,Sales,Sales Executive,9619,46,No,9,Travel_Rarely,Yes,25.93781416056298,Low,3.0,Medium
+119,Research & Development,Healthcare Representative,13503,40,No,22,Travel_Frequently,No,31.279142132222702,Low,2.25,Low
+120,Sales,Sales Executive,5441,51,Yes,10,Travel_Rarely,No,63.25625927521663,Medium,2.75,Medium
+121,Sales,Sales Executive,5209,30,Yes,11,Travel_Rarely,No,67.1980468188999,High,2.25,Low
+124,Research & Development,Healthcare Representative,10673,46,Yes,10,Travel_Frequently,No,66.82296902676049,High,2.0,Low
+125,Sales,Sales Executive,5010,32,No,11,Travel_Rarely,No,33.8236631720044,Low,2.75,Medium
+126,Research & Development,Research Director,13549,54,No,4,Travel_Rarely,No,31.036765761884244,Low,2.0,Low
+128,Sales,Sales Executive,4999,24,No,3,Travel_Rarely,No,43.474508114318546,Medium,2.25,Low
+129,Sales,Sales Executive,4221,28,No,5,Non-Travel,No,28.044185935181197,Low,3.0,Medium
+131,Sales,Sales Executive,13872,58,No,37,Travel_Rarely,No,20.33881468715592,Low,3.0,Medium
+132,Research & Development,Laboratory Technician,2042,44,No,3,Non-Travel,No,38.73098281392121,Medium,2.75,Medium
+133,Human Resources,Human Resources,2073,37,Yes,3,Travel_Rarely,Yes,75.5083536789698,High,2.5,Medium
+134,Research & Development,Research Scientist,2956,32,No,1,Travel_Rarely,No,48.527717937670545,Medium,2.75,Medium
+137,Research & Development,Laboratory Technician,2926,20,Yes,1,Travel_Frequently,Yes,79.93084877208099,High,3.25,High
+138,Research & Development,Research Scientist,4809,34,No,16,Travel_Rarely,No,35.90645794437264,Medium,2.5,Medium
+139,Research & Development,Healthcare Representative,5163,37,No,1,Non-Travel,No,36.9858777346929,Medium,3.25,High
+140,Human Resources,Manager,18844,59,No,3,Non-Travel,No,14.793264397529802,Low,3.0,Medium
+141,Research & Development,Research Director,18172,50,Yes,8,Travel_Frequently,No,56.950667815596724,Medium,2.0,Low
+142,Sales,Sales Executive,5744,25,Yes,6,Travel_Rarely,Yes,62.8573651203983,Medium,2.75,Medium
+143,Research & Development,Research Scientist,2889,25,No,2,Travel_Rarely,No,41.97955861936905,Medium,3.25,High
+144,Research & Development,Laboratory Technician,2871,22,No,0,Travel_Rarely,No,49.82143712001532,Medium,3.0,Medium
+145,Research & Development,Healthcare Representative,7484,51,No,13,Travel_Frequently,No,44.65759490641007,Medium,1.5,Disengaged
+147,Research & Development,Laboratory Technician,6074,34,Yes,9,Travel_Frequently,Yes,72.87747139642875,High,2.0,Low
+148,Human Resources,Manager,17328,54,Yes,5,Non-Travel,No,35.33450619943511,Medium,3.75,High
+150,Research & Development,Laboratory Technician,2774,24,No,5,Travel_Rarely,No,36.767317727033365,Medium,2.75,Medium
+151,Research & Development,Research Scientist,4505,34,No,1,Travel_Rarely,No,48.3066685815501,Medium,2.5,Medium
+152,Sales,Sales Executive,7428,37,No,5,Travel_Rarely,No,27.00404519124898,Low,3.25,High
+153,Research & Development,Manager,11631,34,No,11,Travel_Rarely,No,28.74359710852602,Low,2.25,Low
+154,Sales,Sales Executive,9738,36,No,9,Travel_Frequently,No,30.781152759825748,Low,3.0,Medium
+155,Research & Development,Laboratory Technician,2835,36,No,1,Travel_Rarely,No,48.687012303126046,Medium,2.75,Medium
+158,Sales,Manager,16959,43,Yes,25,Travel_Frequently,No,47.638470008138256,Medium,3.5,High
+159,Research & Development,Research Scientist,2613,30,No,10,Travel_Frequently,No,49.251998659581595,Medium,1.75,Low
+160,Sales,Sales Executive,6146,33,No,7,Non-Travel,No,25.509957393843653,Low,3.0,Medium
+161,Research & Development,Research Scientist,4963,56,Yes,5,Travel_Rarely,Yes,65.70371966106563,High,2.5,Medium
+162,Research & Development,Research Director,19537,51,No,20,Travel_Rarely,No,16.517305759011926,Low,2.5,Medium
+163,Sales,Sales Executive,6172,31,Yes,7,Travel_Rarely,Yes,67.74845612523337,High,2.0,Low
+164,Research & Development,Research Scientist,2368,26,No,5,Travel_Rarely,No,40.93817320120638,Medium,2.25,Low
+165,Research & Development,Healthcare Representative,10312,58,No,40,Travel_Rarely,Yes,23.20731006749964,Low,3.25,High
+167,Sales,Sales Representative,1675,19,Yes,0,Travel_Rarely,Yes,81.39595002154245,High,3.0,Medium
+169,Research & Development,Laboratory Technician,2523,22,No,2,Travel_Rarely,No,42.461391162812966,Medium,3.25,High
+170,Research & Development,Manufacturing Director,6567,49,No,15,Travel_Rarely,No,35.41026377519268,Medium,2.25,Low
+171,Research & Development,Research Scientist,4739,43,No,3,Travel_Frequently,No,43.36224807314855,Medium,3.0,Medium
+174,Sales,Sales Executive,9208,50,No,2,Travel_Frequently,No,38.66070659198621,Medium,3.25,High
+175,Sales,Sales Executive,4559,31,Yes,2,Travel_Rarely,Yes,77.05376035233856,High,2.25,Low
+176,Sales,Sales Executive,8189,41,Yes,9,Travel_Rarely,No,57.82038393412802,Medium,3.0,Medium
+177,Human Resources,Human Resources,2942,26,No,8,Travel_Rarely,No,34.72796687251664,Low,3.0,Medium
+178,Research & Development,Manufacturing Director,4941,36,No,3,Travel_Rarely,No,41.732682272966635,Medium,2.5,Medium
+179,Research & Development,Manufacturing Director,10650,51,No,4,Travel_Frequently,Yes,38.035066302838814,Medium,2.25,Low
+182,Sales,Sales Executive,5902,39,No,15,Travel_Rarely,No,29.01299727129111,Low,3.25,High
+183,Sales,Sales Executive,8639,25,No,2,Travel_Rarely,No,41.68251232706209,Medium,2.25,Low
+184,Human Resources,Human Resources,6347,30,Yes,11,Travel_Rarely,No,62.063526257839065,Medium,2.75,Medium
+190,Research & Development,Laboratory Technician,4200,32,No,5,Travel_Rarely,Yes,38.526377519268515,Medium,2.25,Low
+192,Research & Development,Research Scientist,3452,45,No,6,Travel_Rarely,No,34.05656086935708,Low,3.0,Medium
+193,Research & Development,Research Scientist,4317,38,Yes,3,Travel_Rarely,No,67.0996218105223,High,3.25,High
+194,Research & Development,Research Scientist,2632,30,No,5,Travel_Rarely,No,40.59062185839437,Medium,2.25,Low
+195,Sales,Sales Executive,4668,32,No,8,Travel_Frequently,No,35.637536502465416,Medium,3.25,High
+197,Research & Development,Research Scientist,3204,30,No,3,Travel_Rarely,No,42.20123031260472,Medium,2.75,Medium
+198,Research & Development,Laboratory Technician,2720,30,No,5,Travel_Rarely,No,36.838407774426734,Medium,2.75,Medium
+199,Research & Development,Manager,17181,41,No,7,Travel_Frequently,No,26.43712001531907,Low,2.25,Low
+200,Research & Development,Laboratory Technician,2238,41,No,5,Travel_Rarely,No,39.291134089712294,Medium,2.5,Medium
+201,Research & Development,Laboratory Technician,1483,19,No,1,Travel_Rarely,No,52.28507827086026,Medium,2.5,Medium
+202,Research & Development,Research Scientist,5605,40,No,20,Travel_Frequently,No,39.858537986500075,Medium,2.5,Medium
+204,Sales,Sales Executive,7295,35,No,10,Travel_Rarely,No,30.81550098137776,Low,2.75,Medium
+205,Sales,Sales Representative,2306,53,Yes,7,Travel_Rarely,No,71.01979510747285,High,2.25,Low
+206,Research & Development,Laboratory Technician,2348,45,No,17,Travel_Rarely,No,42.78268466657092,Medium,2.0,Low
+207,Sales,Sales Executive,8998,32,No,9,Travel_Frequently,No,31.755349705586678,Low,3.0,Medium
+208,Research & Development,Manufacturing Director,4319,29,No,10,Non-Travel,No,26.096988845804013,Low,3.25,High
+211,Research & Development,Manufacturing Director,6132,51,No,1,Travel_Rarely,No,46.1647517832352,Medium,2.5,Medium
+214,Research & Development,Research Scientist,3346,58,Yes,1,Travel_Rarely,No,83.46883527215282,High,2.0,Low
+215,Sales,Sales Executive,10855,40,No,12,Travel_Rarely,No,26.128823782852223,Low,2.75,Medium
+216,Sales,Sales Representative,2231,34,No,4,Travel_Frequently,No,43.663985829862604,Medium,3.0,Medium
+217,Research & Development,Research Scientist,2323,22,No,2,Travel_Rarely,No,42.72468763464025,Medium,3.25,High
+218,Research & Development,Research Scientist,2024,27,No,2,Non-Travel,No,43.572861314567476,Medium,2.5,Medium
+221,Research & Development,Research Scientist,2713,28,No,5,Travel_Rarely,No,36.84762315094069,Medium,2.75,Medium
+223,Research & Development,Healthcare Representative,9439,57,Yes,5,Travel_Rarely,No,56.174780985207526,Medium,3.0,Medium
+224,Research & Development,Research Scientist,2566,27,Yes,1,Non-Travel,No,75.85932787591555,High,2.5,Medium
+226,Research & Development,Manager,19926,50,No,5,Travel_Rarely,No,14.187012303126052,Low,2.75,Medium
+227,Research & Development,Research Scientist,2451,41,No,9,Travel_Rarely,No,39.01072334721624,Medium,2.5,Medium
+228,Sales,Sales Executive,9419,30,No,10,Travel_Rarely,No,26.201110632390257,Low,3.0,Medium
+230,Sales,Sales Executive,8686,38,No,8,Travel_Rarely,No,28.984274019819047,Low,2.75,Medium
+231,Research & Development,Research Scientist,3038,32,No,5,Travel_Rarely,No,34.60158456603955,Low,3.0,Medium
+233,Research & Development,Research Scientist,3058,27,Yes,5,Travel_Rarely,No,68.21161855522047,High,2.5,Medium
+235,Sales,Sales Representative,2325,19,No,0,Travel_Frequently,Yes,60.99478194264925,Medium,2.25,Low
+238,Research & Development,Laboratory Technician,2088,36,No,8,Travel_Frequently,No,42.670424625400926,Medium,2.75,Medium
+239,Research & Development,Laboratory Technician,3072,30,No,12,Non-Travel,No,33.19318780219255,Low,2.5,Medium
+240,Sales,Sales Executive,5006,45,Yes,5,Travel_Rarely,No,63.828929101440956,Medium,2.75,Medium
+241,Research & Development,Research Scientist,4257,56,Yes,2,Travel_Rarely,No,75.63315620661592,High,2.5,Medium
+242,Research & Development,Research Scientist,2500,33,No,3,Travel_Rarely,No,37.67348843889128,Medium,3.5,High
+243,Research & Development,Laboratory Technician,1102,19,No,1,Travel_Rarely,Yes,52.786658049691226,Medium,2.5,Medium
+244,Sales,Sales Executive,10453,46,No,24,Travel_Rarely,No,30.294413327588682,Low,2.25,Low
+245,Research & Development,Laboratory Technician,2288,38,No,2,Travel_Rarely,No,42.77076451721002,Medium,3.25,High
+246,Research & Development,Research Scientist,3929,31,Yes,4,Travel_Rarely,No,64.61041696586722,Medium,3.25,High
+247,Research & Development,Research Scientist,2311,34,No,3,Travel_Rarely,No,41.558667241131694,Medium,3.0,Medium
+248,Sales,Sales Representative,3140,41,Yes,4,Travel_Rarely,Yes,72.9218488199531,High,2.25,Low
+249,Research & Development,Laboratory Technician,3690,50,No,3,Travel_Rarely,No,43.379601704246255,Medium,2.5,Medium
+250,Research & Development,Manufacturing Director,4450,53,No,4,Travel_Rarely,No,35.742711474938964,Medium,3.0,Medium
+252,Research & Development,Research Scientist,2756,33,No,8,Travel_Rarely,No,34.972832591316006,Low,3.0,Medium
+253,Research & Development,Manager,19033,40,No,20,Travel_Rarely,No,11.726267413471204,Low,3.25,High
+254,Research & Development,Research Director,18722,55,No,24,Travel_Rarely,No,13.953875245344442,Low,3.0,Medium
+256,Research & Development,Manufacturing Director,9547,34,No,10,Travel_Frequently,No,32.85078270860262,Low,2.75,Medium
+258,Research & Development,Healthcare Representative,13734,51,No,7,Travel_Rarely,No,20.52048925271674,Low,3.0,Medium
+259,Research & Development,Manager,19999,52,No,33,Travel_Rarely,No,14.090909090909093,Low,2.75,Medium
+260,Research & Development,Research Scientist,2279,27,No,7,Travel_Rarely,No,37.418976494805875,Medium,2.75,Medium
+261,Research & Development,Manufacturing Director,5916,35,Yes,1,Travel_Rarely,Yes,76.44911197280865,High,2.5,Medium
+262,Research & Development,Research Scientist,2089,43,No,5,Non-Travel,No,23.578199052132703,Low,4.0,High
+264,Research & Development,Manager,16792,45,No,20,Non-Travel,No,15.131049834841306,Low,2.5,Medium
+267,Research & Development,Research Scientist,3564,37,Yes,8,Travel_Rarely,No,69.36366029967927,High,2.25,Low
+269,Research & Development,Laboratory Technician,4425,35,No,6,Travel_Frequently,No,41.411987170281016,Medium,2.5,Medium
+270,Research & Development,Manufacturing Director,5265,42,No,5,Non-Travel,No,26.66977835224281,Low,3.0,Medium
+271,Research & Development,Manufacturing Director,6553,38,No,1,Travel_Rarely,No,40.155967255493316,Medium,3.25,High
+273,Research & Development,Manufacturing Director,6261,38,No,7,Travel_Rarely,No,30.358561922542965,Low,3.0,Medium
+274,Research & Development,Manufacturing Director,4298,27,No,2,Travel_Frequently,No,52.39736224807315,Medium,2.25,Low
+275,Research & Development,Manufacturing Director,6804,49,Yes,7,Non-Travel,No,51.00734836516827,Medium,3.5,High
+277,Research & Development,Research Scientist,3815,34,Yes,5,Travel_Frequently,No,64.94231413662693,Medium,3.5,High
+281,Research & Development,Laboratory Technician,2741,40,Yes,7,Travel_Rarely,No,61.35621619033942,Medium,3.5,High
+282,Research & Development,Healthcare Representative,6673,38,Yes,1,Travel_Rarely,Yes,77.27071664512424,High,2.25,Low
+283,Sales,Sales Executive,7639,29,No,10,Travel_Rarely,Yes,30.362631049834842,Low,2.75,Medium
+284,Research & Development,Research Scientist,2328,22,Yes,4,Travel_Rarely,No,68.53628704102638,High,3.0,Medium
+286,Research & Development,Laboratory Technician,2153,36,No,8,Travel_Frequently,No,40.76667145387525,Medium,3.0,Medium
+287,Research & Development,Healthcare Representative,4876,40,No,3,Non-Travel,No,35.00007180812868,Medium,2.75,Medium
+288,Research & Development,Healthcare Representative,9396,46,No,4,Travel_Rarely,No,31.049571544832204,Low,2.75,Medium
+291,Sales,Sales Executive,10400,32,No,14,Travel_Rarely,Yes,26.727823256259274,Low,2.75,Medium
+292,Research & Development,Manufacturing Director,8474,30,No,11,Non-Travel,No,24.26336827995596,Low,2.75,Medium
+293,Sales,Sales Executive,9981,27,No,7,Travel_Frequently,No,28.643065728373784,Low,3.25,High
+296,Research & Development,Research Director,12490,51,No,10,Travel_Rarely,No,31.2491023983915,Low,1.75,Low
+297,Research & Development,Research Scientist,2657,30,Yes,5,Travel_Rarely,Yes,66.92134616305233,High,2.75,Medium
+298,Sales,Manager,13591,41,Yes,1,Travel_Rarely,No,59.07238259370962,Medium,3.5,High
+299,Sales,Sales Executive,6696,30,No,6,Travel_Frequently,Yes,42.058619369045914,Medium,2.0,Low
+300,Research & Development,Research Scientist,2058,29,No,6,Travel_Rarely,Yes,37.70991909617502,Medium,2.75,Medium
+302,Sales,Sales Executive,8865,45,No,19,Non-Travel,No,20.112260041169993,Low,3.25,High
+303,Sales,Sales Executive,5940,54,No,6,Travel_Rarely,No,32.599334578007564,Low,2.75,Medium
+304,Research & Development,Laboratory Technician,5914,36,No,13,Travel_Rarely,No,28.997199482981472,Low,3.25,High
+305,Research & Development,Research Scientist,2622,33,No,3,Travel_Rarely,No,44.78560486380392,Medium,2.5,Medium
+306,Research & Development,Research Director,12185,37,Yes,10,Travel_Frequently,No,57.55972042701901,Medium,3.0,Medium
+307,Sales,Sales Executive,10609,38,No,16,Travel_Rarely,No,30.089042079563406,Low,2.25,Low
+308,Research & Development,Manufacturing Director,4345,31,No,5,Non-Travel,No,31.517305759011922,Low,2.5,Medium
+309,Research & Development,Research Scientist,2177,59,No,1,Travel_Rarely,No,47.73507587725597,Medium,3.0,Medium
+311,Sales,Sales Representative,2793,37,No,9,Travel_Frequently,No,41.742304562209775,Medium,2.75,Medium
+312,Sales,Sales Executive,7918,29,No,11,Travel_Frequently,No,33.17715065345397,Low,3.0,Medium
+314,Sales,Sales Executive,8789,35,No,10,Travel_Frequently,No,30.21231270046436,Low,3.25,High
+315,Research & Development,Research Scientist,2389,29,Yes,4,Travel_Rarely,Yes,70.27416343530089,High,2.75,Medium
+316,Research & Development,Laboratory Technician,3212,52,No,2,Travel_Rarely,No,45.190698453731635,Medium,2.75,Medium
+319,Research & Development,Manager,19232,42,No,22,Travel_Rarely,No,11.464287424003064,Low,3.25,High
+321,Human Resources,Human Resources,2267,59,No,2,Travel_Rarely,No,48.25295610129734,Medium,2.5,Medium
+323,Sales,Manager,19517,50,No,7,Travel_Rarely,No,11.089089951649193,Low,3.25,High
+325,Research & Development,Laboratory Technician,2436,33,Yes,5,Travel_Rarely,Yes,67.21228876442147,High,2.75,Medium
+327,Sales,Manager,16064,43,Yes,17,Travel_Rarely,No,43.81672171956532,Medium,3.5,High
+328,Research & Development,Laboratory Technician,2707,33,No,9,Travel_Rarely,Yes,40.491885681459145,Medium,2.25,Low
+329,Sales,Manager,19068,52,Yes,33,Non-Travel,No,42.13473598544689,Medium,2.5,Medium
+330,Sales,Sales Representative,3931,32,No,4,Travel_Rarely,No,38.24414763751257,Medium,2.75,Medium
+331,Research & Development,Laboratory Technician,3730,32,Yes,3,Travel_Rarely,Yes,73.3269424098808,High,2.5,Medium
+332,Research & Development,Laboratory Technician,2232,39,No,3,Travel_Rarely,No,41.662669347503474,Medium,3.0,Medium
+333,Sales,Sales Executive,4465,32,No,3,Non-Travel,No,31.904782421370097,Low,3.25,High
+334,Research & Development,Research Scientist,3072,41,No,1,Travel_Rarely,No,52.01136962037437,Medium,2.25,Low
+335,Research & Development,Research Scientist,3319,40,No,9,Travel_Rarely,No,36.04983484130403,Medium,2.75,Medium
+336,Research & Development,Manager,19202,45,No,24,Travel_Rarely,No,9.685600076595337,Low,3.5,High
+337,Research & Development,Research Director,13675,31,No,2,Travel_Frequently,No,36.416343530087616,Medium,2.75,Medium
+338,Research & Development,Research Scientist,2911,33,No,2,Travel_Rarely,No,45.58695964383169,Medium,2.75,Medium
+339,Research & Development,Manufacturing Director,5957,34,No,11,Travel_Rarely,No,34.39513619608407,Low,2.5,Medium
+340,Research & Development,Research Scientist,3920,37,No,3,Travel_Rarely,No,46.71317439800852,Medium,2.0,Low
+341,Research & Development,Manufacturing Director,6434,45,No,3,Travel_Frequently,No,42.94899229259419,Medium,2.75,Medium
+342,Research & Development,Manufacturing Director,10048,37,No,1,Travel_Frequently,Yes,46.009406864857105,Medium,2.5,Medium
+343,Research & Development,Healthcare Representative,10938,39,No,19,Travel_Frequently,No,29.201373928862083,Low,3.0,Medium
+346,Research & Development,Research Scientist,2340,29,No,6,Travel_Rarely,No,33.70230743453492,Low,3.25,High
+347,Research & Development,Research Scientist,6545,42,Yes,3,Travel_Rarely,No,65.98468093254823,High,3.0,Medium
+349,Sales,Sales Executive,6931,29,No,3,Travel_Rarely,No,31.840155105557947,Low,3.5,High
+350,Research & Development,Manufacturing Director,4898,25,No,4,Travel_Rarely,No,38.78929101440951,Medium,2.5,Medium
+351,Research & Development,Laboratory Technician,2593,42,Yes,9,Travel_Rarely,No,68.82378285221888,High,2.5,Medium
+352,Research & Development,Research Director,19436,40,No,21,Travel_Rarely,No,16.6502704772847,Low,2.5,Medium
+353,Research & Development,Research Scientist,2723,51,No,1,Travel_Rarely,No,47.016276509167504,Medium,3.0,Medium
+355,Research & Development,Laboratory Technician,3479,31,No,5,Travel_Frequently,Yes,40.83919766384222,Medium,2.75,Medium
+359,Research & Development,Laboratory Technician,2794,32,No,5,Travel_Frequently,No,45.37735171621428,Medium,2.25,Low
+361,Sales,Sales Executive,5249,38,No,8,Non-Travel,No,24.872660251807172,Low,3.25,High
+362,Research & Development,Laboratory Technician,2176,32,No,6,Travel_Rarely,No,39.37275599597875,Medium,2.5,Medium
+363,Sales,Manager,16872,46,Yes,7,Travel_Rarely,No,53.66209488247403,Medium,2.0,Low
+364,Research & Development,Laboratory Technician,3485,28,No,0,Travel_Rarely,Yes,56.285844224232854,Medium,2.0,Low
+366,Sales,Sales Executive,6644,29,No,0,Travel_Rarely,No,52.12707645172101,Medium,2.0,Low
+367,Research & Development,Healthcare Representative,5582,31,No,9,Travel_Rarely,No,33.07063526257839,Low,2.75,Medium
+369,Research & Development,Healthcare Representative,4000,25,No,6,Non-Travel,No,31.97149217291398,Low,2.5,Medium
+372,Research & Development,Healthcare Representative,13496,45,Yes,20,Travel_Rarely,No,49.015630236009386,Medium,3.25,High
+373,Research & Development,Laboratory Technician,3210,36,No,15,Travel_Rarely,No,30.738785963904448,Low,3.5,High
+374,Research & Development,Manager,19045,55,Yes,36,Travel_Rarely,No,45.346833261525205,Medium,2.75,Medium
+376,Research & Development,Manager,11849,47,Yes,10,Non-Travel,Yes,55.2747857724161,Medium,2.0,Low
+377,Research & Development,Research Scientist,2070,28,No,5,Travel_Rarely,No,34.05775767150175,Low,3.25,High
+378,Sales,Sales Executive,6502,37,No,5,Travel_Rarely,No,26.404926037627458,Low,3.5,High
+379,Research & Development,Research Scientist,3230,21,No,3,Travel_Rarely,No,38.53063813490354,Medium,3.25,High
+380,Research & Development,Research Director,13603,37,Yes,5,Non-Travel,No,47.511130259945425,Medium,2.75,Medium
+381,Research & Development,Manager,11996,35,No,7,Travel_Rarely,No,26.444899229259423,Low,2.5,Medium
+382,Sales,Sales Executive,5605,38,Yes,8,Travel_Rarely,No,66.6767198046819,High,2.25,Low
+384,Research & Development,Manufacturing Director,6397,26,No,6,Travel_Frequently,No,40.634065776245876,Medium,2.25,Low
+385,Research & Development,Research Director,19144,50,No,10,Travel_Rarely,No,20.671046962516154,Low,2.0,Low
+386,Research & Development,Research Director,17584,53,Yes,5,Travel_Rarely,No,47.27021398822347,Medium,2.75,Medium
+387,Sales,Sales Executive,4907,42,No,20,Travel_Rarely,No,33.959260854995456,Low,2.75,Medium
+388,Sales,Sales Executive,4554,29,No,10,Travel_Frequently,No,39.4239791277706,Medium,2.75,Medium
+389,Research & Development,Laboratory Technician,5415,55,Yes,10,Travel_Rarely,No,61.472305998372356,Medium,3.0,Medium
+390,Research & Development,Healthcare Representative,4741,26,Yes,5,Travel_Frequently,No,74.63234238115753,High,2.0,Low
+391,Research & Development,Research Scientist,2115,37,No,17,Travel_Rarely,No,32.18033414715879,Low,3.5,High
+392,Research & Development,Laboratory Technician,3161,44,Yes,1,Travel_Frequently,Yes,83.2578390540476,High,2.75,Medium
+393,Research & Development,Healthcare Representative,5745,38,No,2,Travel_Rarely,No,36.4015031834937,Medium,3.5,High
+394,Research & Development,Laboratory Technician,2373,26,Yes,3,Travel_Rarely,Yes,76.93159078941069,High,2.25,Low
+395,Research & Development,Research Scientist,3310,28,No,5,Travel_Rarely,No,30.607137727990807,Low,3.5,High
+396,Research & Development,Research Director,18665,49,Yes,3,Travel_Frequently,No,58.665278376178854,Medium,2.5,Medium
+397,Research & Development,Research Scientist,4485,36,No,8,Travel_Rarely,No,34.514816410551006,Low,2.75,Medium
+399,Sales,Sales Representative,2789,31,No,2,Travel_Frequently,No,50.74757049164633,Medium,2.75,Medium
+401,Sales,Sales Executive,5828,26,Yes,8,Travel_Rarely,Yes,59.11041696586721,Medium,3.25,High
+403,Research & Development,Research Scientist,2326,37,Yes,4,Travel_Frequently,No,75.35710182392647,High,2.75,Medium
+404,Sales,Sales Executive,13525,42,No,20,Travel_Frequently,No,25.79563406577625,Low,3.0,Medium
+405,Research & Development,Laboratory Technician,1420,18,No,0,Travel_Rarely,Yes,51.73165302312223,Medium,3.0,Medium
+406,Sales,Sales Executive,8020,35,No,11,Travel_Rarely,No,31.6792330891857,Low,2.5,Medium
+407,Research & Development,Laboratory Technician,3688,36,No,1,Travel_Frequently,No,47.10950739623726,Medium,3.5,High
+408,Research & Development,Manufacturing Director,5482,51,No,4,Travel_Rarely,No,38.02046531667385,Medium,2.5,Medium
+410,Sales,Manager,16015,41,No,22,Travel_Rarely,No,17.51759299152664,Low,3.0,Medium
+411,Sales,Sales Representative,1200,18,No,0,Travel_Rarely,No,52.02127914213223,Medium,3.0,Medium
+412,Research & Development,Healthcare Representative,5661,28,No,8,Travel_Rarely,No,34.78481497438843,Low,2.5,Medium
+416,Sales,Sales Executive,6929,31,No,8,Travel_Rarely,No,29.47915170663986,Low,3.0,Medium
+417,Research & Development,Healthcare Representative,9613,39,No,18,Travel_Rarely,No,24.127531236535976,Low,3.25,High
+419,Research & Development,Laboratory Technician,5674,36,No,9,Non-Travel,No,29.76770070371966,Low,2.5,Medium
+420,Sales,Sales Executive,5484,32,No,13,Travel_Rarely,No,33.199650533773756,Low,2.75,Medium
+421,Research & Development,Research Director,12061,38,No,10,Travel_Rarely,No,29.995691512279187,Low,2.0,Low
+422,Research & Development,Healthcare Representative,5660,58,Yes,5,Non-Travel,No,57.967949638565756,Medium,2.75,Medium
+423,Research & Development,Research Scientist,4821,31,Yes,5,Travel_Rarely,No,60.43611470151755,Medium,3.25,High
+424,Human Resources,Human Resources,6410,31,No,2,Travel_Rarely,No,48.25331514194074,Medium,1.75,Low
+425,Research & Development,Laboratory Technician,5210,45,No,24,Travel_Frequently,No,44.01491215472259,Medium,2.0,Low
+426,Research & Development,Research Scientist,2695,31,Yes,2,Travel_Rarely,No,75.87131983340515,High,2.75,Medium
+428,Research & Development,Manager,11878,33,No,10,Travel_Frequently,No,27.963880511273874,Low,3.0,Medium
+429,Research & Development,Manager,17068,39,Yes,21,Travel_Rarely,No,49.76770070371966,Medium,2.5,Medium
+430,Research & Development,Laboratory Technician,2455,43,No,8,Travel_Frequently,No,38.550911963234235,Medium,3.25,High
+431,Research & Development,Healthcare Representative,13964,49,Yes,7,Travel_Rarely,No,52.035880128297194,Medium,2.75,Medium
+433,Research & Development,Research Scientist,4941,52,No,8,Travel_Rarely,Yes,37.550864091148455,Medium,2.25,Low
+434,Research & Development,Research Scientist,2478,27,Yes,4,Travel_Rarely,No,71.97517832351956,High,2.5,Medium
+436,Sales,Sales Executive,5228,32,Yes,13,Travel_Rarely,No,65.35485183589451,High,2.5,Medium
+437,Sales,Sales Executive,4478,27,Yes,5,Travel_Rarely,No,60.88766815070134,Medium,3.25,High
+438,Sales,Sales Executive,7547,31,No,7,Travel_Rarely,No,25.029201972329933,Low,3.5,High
+439,Research & Development,Research Scientist,5055,32,No,7,Travel_Rarely,No,33.76442146584327,Low,2.75,Medium
+440,Research & Development,Research Scientist,3464,28,Yes,3,Travel_Rarely,Yes,77.31349035377472,High,2.0,Low
+441,Research & Development,Research Scientist,5775,30,No,10,Travel_Rarely,No,27.362008712719614,Low,3.5,High
+442,Research & Development,Manufacturing Director,8943,31,No,10,Travel_Frequently,No,33.64593805352099,Low,2.75,Medium
+444,Research & Development,Manager,19272,39,No,21,Travel_Frequently,No,18.22980994781943,Low,3.0,Medium
+445,Sales,Sales Executive,5238,39,Yes,1,Travel_Rarely,Yes,73.70532337593949,High,3.0,Medium
+446,Sales,Sales Executive,4682,33,No,7,Travel_Frequently,No,41.07365120398296,Medium,2.5,Medium
+447,Research & Development,Research Director,18300,47,No,3,Travel_Rarely,No,18.69124898271818,Low,3.25,High
+448,Research & Development,Laboratory Technician,5257,43,No,9,Travel_Frequently,No,36.680310211115895,Medium,3.0,Medium
+449,Sales,Sales Executive,6349,27,Yes,5,Non-Travel,No,57.060893293120785,Medium,2.75,Medium
+450,Research & Development,Research Scientist,4869,54,No,4,Travel_Frequently,No,40.19110536646081,Medium,3.0,Medium
+451,Research & Development,Healthcare Representative,9985,43,No,1,Travel_Rarely,No,42.91052707166451,Medium,2.25,Low
+452,Research & Development,Research Scientist,3697,45,No,10,Travel_Rarely,No,30.09765905500503,Low,3.5,High
+453,Sales,Sales Executive,7457,40,Yes,4,Travel_Rarely,No,67.23859447556131,High,2.25,Low
+454,Research & Development,Laboratory Technician,2119,29,Yes,7,Travel_Rarely,Yes,76.7205227631768,High,1.5,Disengaged
+455,Research & Development,Laboratory Technician,3983,29,No,3,Travel_Rarely,No,41.17569055483747,Medium,2.75,Medium
+456,Sales,Sales Executive,6118,30,No,10,Travel_Rarely,No,30.54681889989947,Low,3.0,Medium
+458,Sales,Sales Executive,6214,27,No,8,Travel_Rarely,No,34.05680022978601,Low,2.5,Medium
+460,Research & Development,Manufacturing Director,6347,37,No,6,Travel_Rarely,No,28.427162621475414,Low,3.25,High
+461,Research & Development,Research Director,11510,38,Yes,11,Travel_Rarely,No,53.448346019436066,Medium,3.0,Medium
+462,Research & Development,Manufacturing Director,7143,31,Yes,11,Travel_Rarely,No,59.19742448178468,Medium,3.0,Medium
+463,Sales,Sales Executive,8268,29,Yes,7,Travel_Rarely,No,59.53456364593806,Medium,2.75,Medium
+464,Research & Development,Manufacturing Director,8095,35,No,16,Travel_Rarely,No,29.762315094068647,Low,2.75,Medium
+465,Research & Development,Research Scientist,2904,23,No,4,Travel_Rarely,No,37.77799320216382,Medium,3.0,Medium
+466,Research & Development,Manufacturing Director,6032,41,Yes,5,Travel_Rarely,No,62.47821820096702,Medium,2.75,Medium
+467,Sales,Sales Representative,2976,47,No,0,Travel_Frequently,No,56.50138829048782,Medium,2.75,Medium
+468,Research & Development,Research Director,15992,42,No,1,Travel_Rarely,No,31.3660539039686,Low,2.75,Medium
+469,Sales,Sales Executive,4649,29,No,4,Non-Travel,No,30.480731485470823,Low,3.0,Medium
+470,Human Resources,Human Resources,2696,42,Yes,3,Travel_Rarely,No,71.0518215328642,High,3.0,Medium
+471,Research & Development,Laboratory Technician,2370,32,No,8,Travel_Rarely,No,37.29917660012447,Medium,2.75,Medium
+473,Sales,Manager,12504,48,No,0,Travel_Rarely,No,44.41248982718177,Medium,2.0,Low
+474,Research & Development,Research Scientist,5974,37,Yes,7,Travel_Rarely,No,62.55457417779693,Medium,2.75,Medium
+475,Sales,Sales Executive,4736,30,Yes,2,Non-Travel,No,62.72983388386232,Medium,3.5,High
+476,Sales,Sales Executive,5296,26,No,8,Travel_Rarely,No,31.62896739910958,Low,3.0,Medium
+477,Research & Development,Healthcare Representative,6781,42,No,1,Travel_Rarely,No,45.31035473215568,Medium,2.5,Medium
+478,Sales,Sales Representative,2174,21,Yes,3,Travel_Frequently,Yes,84.01175259706065,High,2.0,Low
+479,Sales,Sales Executive,6653,36,No,1,Non-Travel,No,33.206137201397866,Low,3.5,High
+481,Sales,Sales Executive,9699,36,No,13,Travel_Frequently,No,34.4688592081957,Low,2.5,Medium
+482,Research & Development,Healthcare Representative,6755,57,No,3,Travel_Rarely,No,33.890037818947775,Low,3.25,High
+483,Research & Development,Laboratory Technician,2213,40,Yes,7,Travel_Rarely,No,62.05131887596343,Medium,3.5,High
+484,Sales,Sales Representative,2610,21,No,3,Non-Travel,No,39.80140265211355,Medium,2.5,Medium
+485,Sales,Sales Representative,2851,33,Yes,1,Travel_Rarely,Yes,75.02958494901624,High,3.25,High
+486,Research & Development,Laboratory Technician,3452,37,No,5,Travel_Rarely,No,37.69292450572072,Medium,2.5,Medium
+487,Research & Development,Manufacturing Director,5258,46,No,1,Non-Travel,No,36.860811910574945,Medium,3.25,High
+488,Sales,Sales Executive,9355,41,No,8,Travel_Frequently,Yes,36.73991095792044,Medium,2.25,Low
+491,Research & Development,Healthcare Representative,10496,50,No,4,Travel_Rarely,No,25.965077313418544,Low,3.25,High
+492,Sales,Sales Executive,6380,40,Yes,6,Travel_Rarely,Yes,62.02008233998756,Medium,2.75,Medium
+493,Research & Development,Research Scientist,2657,31,Yes,2,Travel_Rarely,No,77.73952798123415,High,2.5,Medium
+494,Sales,Sales Representative,2716,21,No,1,Travel_Rarely,Yes,47.02549188568146,Medium,3.0,Medium
+495,Research & Development,Research Scientist,2201,29,No,3,Travel_Rarely,No,38.06711666427306,Medium,3.5,High
+496,Research & Development,Healthcare Representative,6540,35,No,1,Travel_Rarely,No,45.627626980707554,Medium,2.5,Medium
+497,Research & Development,Laboratory Technician,3816,27,No,5,Travel_Rarely,No,33.57736129063144,Low,3.0,Medium
+498,Sales,Sales Executive,5253,28,No,7,Travel_Rarely,No,31.685576140552445,Low,3.0,Medium
+499,Research & Development,Healthcare Representative,10965,49,No,5,Travel_Rarely,No,27.802192541529035,Low,2.5,Medium
+500,Sales,Sales Executive,4936,51,No,7,Travel_Rarely,No,32.10290104839868,Low,3.0,Medium
+501,Research & Development,Research Scientist,2543,36,No,2,Travel_Rarely,No,42.43506151563024,Medium,3.25,High
+502,Sales,Sales Executive,5304,34,Yes,5,Non-Travel,Yes,58.43661735841831,Medium,2.75,Medium
+505,Research & Development,Manager,16659,55,Yes,5,Travel_Rarely,No,44.85159653406099,Medium,3.25,High
+507,Sales,Sales Executive,4260,24,Yes,5,Travel_Rarely,No,59.35647948681124,Medium,3.5,High
+508,Sales,Sales Representative,2476,30,No,1,Travel_Rarely,No,49.15962947005601,Medium,2.75,Medium
+510,Research & Development,Research Scientist,3102,26,No,6,Travel_Frequently,Yes,43.15369333141845,Medium,2.5,Medium
+511,Research & Development,Research Scientist,2244,22,No,2,Travel_Rarely,No,50.101417013739294,Medium,2.25,Low
+513,Sales,Sales Executive,7596,36,No,10,Travel_Rarely,No,32.237421609459524,Low,2.5,Medium
+514,Research & Development,Research Scientist,2285,30,Yes,1,Travel_Frequently,Yes,80.77471396428743,High,3.25,High
+515,Research & Development,Laboratory Technician,3034,37,No,18,Travel_Rarely,No,38.24321413183973,Medium,2.5,Medium
+516,Sales,Sales Executive,5715,40,No,5,Travel_Rarely,No,31.077361290631433,Low,3.0,Medium
+517,Research & Development,Laboratory Technician,2576,42,No,5,Travel_Rarely,No,40.66434487050601,Medium,2.25,Low
+518,Research & Development,Manufacturing Director,4197,37,Yes,1,Travel_Rarely,No,78.71214514816411,High,2.5,Medium
+520,Research & Development,Research Director,14336,43,No,25,Travel_Rarely,No,27.00069414524391,Low,2.0,Low
+521,Research & Development,Laboratory Technician,3448,40,No,1,Travel_Rarely,No,49.698190435157265,Medium,2.5,Medium
+522,Research & Development,Research Director,19406,54,No,4,Travel_Rarely,No,25.14431040260424,Low,1.75,Low
+523,Sales,Sales Executive,6538,34,No,3,Non-Travel,No,30.993896309062187,Low,3.0,Medium
+524,Research & Development,Manufacturing Director,4306,31,No,13,Travel_Rarely,No,42.0231940255637,Medium,1.75,Low
+525,Research & Development,Laboratory Technician,2258,43,No,3,Travel_Frequently,No,42.992077169802286,Medium,3.5,High
+526,Research & Development,Healthcare Representative,4522,43,Yes,5,Travel_Rarely,No,62.64792474508115,Medium,3.0,Medium
+527,Sales,Sales Executive,4487,25,Yes,5,Travel_Rarely,No,64.51218344583273,Medium,2.75,Medium
+529,Research & Development,Research Scientist,4449,37,Yes,13,Non-Travel,No,59.56220977547992,Medium,2.75,Medium
+530,Research & Development,Laboratory Technician,2218,31,No,4,Travel_Rarely,No,42.317463736895014,Medium,2.5,Medium
+531,Research & Development,Manager,19197,39,Yes,21,Travel_Frequently,No,50.14672794293647,Medium,2.75,Medium
+532,Sales,Sales Executive,13212,56,No,7,Travel_Frequently,No,29.844056680549574,Low,2.5,Medium
+533,Sales,Sales Executive,6577,30,No,5,Travel_Rarely,No,31.76073531523769,Low,2.75,Medium
+534,Sales,Sales Executive,8392,41,No,10,Travel_Rarely,No,31.18950165158696,Low,2.5,Medium
+536,Research & Development,Laboratory Technician,4558,28,No,10,Travel_Rarely,No,36.236895016515874,Medium,2.5,Medium
+538,Research & Development,Laboratory Technician,4031,25,No,2,Travel_Rarely,Yes,49.567044856144385,Medium,2.0,Low
+543,Research & Development,Manufacturing Director,7969,52,Yes,5,Travel_Rarely,No,58.11001005313802,Medium,3.0,Medium
+544,Research & Development,Research Scientist,2654,45,No,2,Travel_Rarely,No,47.74347742831155,Medium,2.5,Medium
+546,Research & Development,Manager,16555,52,No,5,Travel_Rarely,No,16.806692517592992,Low,3.0,Medium
+547,Research & Development,Research Scientist,4556,42,No,5,Travel_Frequently,No,41.23952798123415,Medium,2.5,Medium
+548,Research & Development,Manufacturing Director,6091,30,No,5,Travel_Rarely,No,32.40054574177797,Low,2.75,Medium
+549,Research & Development,Manager,19566,60,No,29,Travel_Rarely,No,23.751855043324237,Low,1.5,Disengaged
+550,Research & Development,Manufacturing Director,4810,46,No,10,Travel_Rarely,No,34.08695964383168,Low,2.75,Medium
+551,Research & Development,Healthcare Representative,4523,42,No,6,Travel_Frequently,No,34.01024462635837,Low,3.5,High
+554,Sales,Sales Representative,3202,24,Yes,5,Travel_Rarely,Yes,69.84022691368665,High,2.25,Low
+555,Sales,Sales Representative,2351,34,No,2,Travel_Frequently,Yes,53.142371583129886,Medium,2.5,Medium
+556,Research & Development,Laboratory Technician,1702,38,Yes,1,Travel_Frequently,No,79.72404136148212,High,3.5,High
+558,Sales,Manager,18041,40,No,20,Travel_Rarely,No,14.850399731916319,Low,3.0,Medium
+560,Research & Development,Research Scientist,2886,26,No,3,Travel_Rarely,No,46.25623533917373,Medium,2.25,Low
+562,Research & Development,Laboratory Technician,2097,30,No,5,Non-Travel,No,32.6585762841687,Low,2.75,Medium
+564,Research & Development,Research Director,11935,29,No,10,Travel_Rarely,No,26.52520465316674,Low,2.5,Medium
+565,Research & Development,Research Scientist,2546,29,No,2,Travel_Rarely,Yes,46.06747570491647,Medium,2.75,Medium
+566,Human Resources,Human Resources,2564,19,No,1,Travel_Rarely,Yes,49.043779022452014,Medium,2.75,Medium
+567,Sales,Sales Executive,8412,30,No,9,Non-Travel,No,26.163172004404235,Low,2.5,Medium
+568,Sales,Manager,14118,57,No,1,Travel_Rarely,No,37.46950548135382,Medium,2.25,Low
+569,Research & Development,Manager,17046,50,No,27,Travel_Rarely,No,19.796663315620666,Low,2.5,Medium
+571,Research & Development,Laboratory Technician,2564,30,No,11,Non-Travel,No,30.225597204270194,Low,3.0,Medium
+573,Sales,Sales Executive,10266,60,No,18,Travel_Frequently,No,33.72241371056537,Low,2.5,Medium
+574,Research & Development,Manufacturing Director,5070,47,No,5,Travel_Rarely,No,33.744674230456226,Low,2.75,Medium
+575,Research & Development,Research Director,17861,46,No,3,Travel_Rarely,No,28.36009382928814,Low,2.0,Low
+577,Research & Development,Laboratory Technician,4230,35,No,5,Travel_Rarely,No,34.85051941213079,Low,2.75,Medium
+578,Research & Development,Laboratory Technician,3780,54,No,1,Travel_Rarely,No,45.624754655560345,Medium,3.0,Medium
+579,Research & Development,Research Scientist,2768,34,No,7,Travel_Rarely,No,34.95703480300637,Low,3.0,Medium
+580,Sales,Sales Executive,9071,46,Yes,3,Travel_Rarely,No,62.659246493369714,Medium,3.0,Medium
+581,Research & Development,Manufacturing Director,10648,31,No,13,Travel_Rarely,No,24.58315381301163,Low,3.0,Medium
+582,Research & Development,Manager,13610,33,Yes,7,Travel_Rarely,Yes,50.68373306524966,Medium,3.0,Medium
+584,Research & Development,Laboratory Technician,3408,33,No,4,Travel_Rarely,Yes,42.56903154770453,Medium,2.25,Low
+585,Sales,Sales Representative,2983,30,No,3,Travel_Rarely,No,40.67399109579205,Medium,3.0,Medium
+586,Research & Development,Healthcare Representative,7632,35,Yes,8,Travel_Rarely,No,56.735482789985156,Medium,3.25,High
+587,Research & Development,Healthcare Representative,9824,31,No,1,Travel_Frequently,Yes,46.304298913303654,Medium,2.5,Medium
+590,Human Resources,Human Resources,9950,34,Yes,3,Travel_Frequently,Yes,71.95660395423428,High,2.25,Low
+591,Research & Development,Laboratory Technician,2093,42,No,2,Travel_Frequently,No,51.66384221360525,Medium,2.75,Medium
+592,Sales,Sales Executive,9980,36,No,10,Non-Travel,No,22.28074584709656,Low,2.75,Medium
+593,Research & Development,Laboratory Technician,3894,22,No,2,Travel_Frequently,Yes,49.29285748480062,Medium,2.75,Medium
+595,Sales,Sales Executive,4051,48,No,9,Travel_Rarely,No,33.267987936234384,Low,3.0,Medium
+597,Sales,Manager,16835,55,No,10,Travel_Rarely,No,21.89262291158026,Low,2.25,Low
+599,Sales,Sales Executive,6230,41,No,14,Non-Travel,No,21.763009239312556,Low,3.5,High
+600,Sales,Sales Executive,4717,35,No,11,Travel_Rarely,No,34.20939250323137,Low,2.75,Medium
+601,Research & Development,Manufacturing Director,13237,40,No,20,Travel_Rarely,No,22.992962803389343,Low,2.75,Medium
+602,Research & Development,Laboratory Technician,3755,39,No,8,Travel_Frequently,No,38.65766671453875,Medium,3.0,Medium
+604,Sales,Sales Executive,6582,31,Yes,6,Travel_Rarely,No,58.117789267078365,Medium,3.25,High
+605,Research & Development,Manufacturing Director,7406,42,Yes,10,Travel_Rarely,No,62.48755325769545,Medium,2.5,Medium
+606,Sales,Sales Executive,4805,45,No,8,Travel_Rarely,No,30.457178419263727,Low,3.25,High
+608,Human Resources,Human Resources,2741,26,Yes,7,Travel_Frequently,Yes,73.62894346306669,High,2.5,Medium
+611,Research & Development,Manufacturing Director,4262,29,No,3,Travel_Rarely,No,33.53566470391115,Low,3.75,High
+612,Research & Development,Research Director,16184,33,No,6,Travel_Rarely,No,19.11328929101441,Low,2.75,Medium
+613,Sales,Manager,11557,31,No,5,Travel_Rarely,No,25.204653166738478,Low,2.75,Medium
+614,Sales,Sales Representative,1878,18,Yes,0,Travel_Frequently,Yes,89.7650677390014,High,2.5,Medium
+615,Sales,Sales Executive,10932,40,No,1,Non-Travel,No,38.482000095744176,Medium,2.0,Low
+616,Research & Development,Healthcare Representative,6811,41,Yes,8,Non-Travel,No,60.089042079563406,Medium,2.25,Low
+618,Sales,Sales Executive,4306,26,No,0,Travel_Rarely,No,51.56864857101825,Medium,2.5,Medium
+620,Sales,Sales Executive,4859,35,No,5,Travel_Rarely,No,35.84063382641582,Medium,2.5,Medium
+621,Sales,Sales Executive,5337,34,No,10,Travel_Rarely,No,26.120446167839535,Low,3.75,High
+622,Research & Development,Laboratory Technician,2340,26,Yes,1,Travel_Rarely,Yes,82.97503470726221,High,2.25,Low
+623,Research & Development,Manufacturing Director,7491,37,No,6,Travel_Rarely,No,26.92110680262339,Low,3.25,High
+624,Research & Development,Healthcare Representative,10527,46,No,2,Travel_Frequently,No,44.196993633012596,Medium,2.25,Low
+625,Sales,Manager,16595,41,No,18,Travel_Rarely,No,22.208578677772994,Low,2.25,Low
+626,Sales,Sales Executive,8834,37,No,9,Non-Travel,No,27.425798267030498,Low,2.25,Low
+630,Research & Development,Research Scientist,5577,52,Yes,10,Travel_Rarely,No,63.077217674374076,Medium,2.75,Medium
+631,Sales,Sales Executive,4707,32,No,4,Non-Travel,Yes,26.768011872277274,Low,3.5,High
+632,Sales,Sales Representative,2400,24,No,2,Travel_Frequently,No,45.80513667480493,Medium,3.5,High
+634,Research & Development,Healthcare Representative,9824,38,No,1,Travel_Rarely,No,37.66793527694002,Medium,3.0,Medium
+635,Research & Development,Manufacturing Director,6447,37,No,6,Travel_Rarely,No,35.568241658289054,Medium,2.25,Low
+638,Research & Development,Research Director,19502,49,Yes,31,Travel_Rarely,No,42.92701900521806,Medium,3.0,Medium
+639,Research & Development,Research Scientist,2725,24,Yes,6,Travel_Rarely,No,63.195461726267425,Medium,3.25,High
+641,Sales,Sales Executive,6272,26,No,5,Travel_Rarely,No,33.980444252956104,Low,2.5,Medium
+643,Research & Development,Laboratory Technician,2127,24,No,1,Travel_Rarely,No,49.61908181339461,Medium,2.75,Medium
+644,Human Resources,Manager,18200,50,No,32,Travel_Frequently,No,25.095624491359093,Low,2.25,Low
+645,Sales,Sales Representative,2096,25,No,7,Travel_Rarely,No,37.65989276652784,Medium,2.75,Medium
+647,Research & Development,Laboratory Technician,2886,24,Yes,6,Travel_Frequently,Yes,73.43805352099191,High,2.5,Medium
+648,Sales,Sales Representative,2033,30,No,1,Travel_Frequently,Yes,58.379194791517065,Medium,2.25,Low
+649,Research & Development,Research Scientist,3622,34,Yes,6,Travel_Rarely,No,65.65094068648571,High,2.75,Medium
+650,Sales,Sales Executive,4233,31,No,3,Travel_Rarely,Yes,48.11929723778066,Medium,1.75,Low
+652,Research & Development,Laboratory Technician,3681,35,No,3,Travel_Rarely,No,43.391450045478486,Medium,2.5,Medium
+653,Sales,Sales Executive,5460,31,No,7,Travel_Rarely,No,29.594882474029394,Low,3.25,High
+655,Research & Development,Research Scientist,2187,27,No,5,Travel_Rarely,No,42.99463832639188,Medium,2.0,Low
+656,Sales,Sales Executive,9602,37,Yes,3,Travel_Rarely,No,61.96019436066831,Medium,3.0,Medium
+657,Research & Development,Research Scientist,2836,20,No,1,Travel_Rarely,No,46.86751400258509,Medium,3.0,Medium
+659,Research & Development,Healthcare Representative,4089,42,No,10,Travel_Rarely,No,31.39977978840538,Low,3.25,High
+661,Research & Development,Research Director,16627,43,Yes,1,Travel_Rarely,No,62.34826942409881,Medium,2.5,Medium
+662,Research & Development,Research Scientist,2619,38,No,0,Travel_Rarely,No,55.60773612906315,Medium,2.25,Low
+663,Research & Development,Laboratory Technician,5679,43,Yes,8,Travel_Frequently,No,64.30657283737851,Medium,3.25,High
+664,Research & Development,Manager,15402,48,No,3,Travel_Rarely,No,31.597323950404515,Low,2.0,Low
+665,Human Resources,Human Resources,5985,44,No,2,Travel_Rarely,No,43.358274690028246,Medium,2.5,Medium
+666,Sales,Sales Representative,2579,34,Yes,8,Travel_Rarely,No,65.20584996888314,High,3.0,Medium
+667,Sales,Sales Representative,3041,27,No,4,Travel_Rarely,Yes,41.23399875532577,Medium,2.5,Medium
+669,Sales,Sales Representative,3447,21,No,3,Travel_Rarely,No,40.06314328115276,Medium,3.0,Medium
+671,Research & Development,Manager,19513,44,Yes,2,Travel_Rarely,No,46.4579922447221,Medium,3.75,High
+675,Research & Development,Research Scientist,2773,22,No,2,Travel_Rarely,No,47.58681602757432,Medium,2.5,Medium
+677,Sales,Sales Executive,7104,33,No,5,Travel_Rarely,No,29.24876729379099,Low,3.0,Medium
+679,Research & Development,Research Scientist,6322,32,Yes,6,Travel_Rarely,No,63.91462013499929,Medium,2.5,Medium
+680,Research & Development,Research Scientist,2083,30,No,1,Travel_Frequently,No,52.85882521901479,Medium,3.0,Medium
+682,Sales,Sales Executive,8381,53,No,14,Travel_Rarely,No,27.567619321173826,Low,3.0,Medium
+683,Research & Development,Research Scientist,2691,34,No,10,Travel_Rarely,No,36.87658576284169,Medium,2.75,Medium
+684,Sales,Sales Executive,4286,45,No,1,Travel_Frequently,Yes,57.2313418545646,Medium,2.0,Low
+686,Research & Development,Laboratory Technician,2659,26,Yes,3,Travel_Rarely,No,69.28234956197042,High,3.25,High
+689,Research & Development,Manufacturing Director,9434,37,No,10,Travel_Rarely,No,26.18136339700321,Low,3.0,Medium
+690,Sales,Sales Executive,5561,29,No,6,Travel_Rarely,No,34.91646321030208,Low,2.5,Medium
+691,Research & Development,Research Scientist,6646,35,No,17,Travel_Rarely,No,33.488079850639096,Low,2.5,Medium
+692,Research & Development,Healthcare Representative,7725,33,No,13,Travel_Frequently,No,35.249413566949116,Medium,2.75,Medium
+698,Human Resources,Human Resources,10725,54,No,9,Travel_Rarely,No,24.48178467135813,Low,3.0,Medium
+699,Research & Development,Manufacturing Director,8847,36,Yes,3,Travel_Rarely,No,68.40868399636173,High,2.25,Low
+700,Research & Development,Research Scientist,2045,27,No,4,Travel_Rarely,No,42.54521518502561,Medium,2.5,Medium
+701,Research & Development,Research Scientist,1009,20,Yes,1,Travel_Rarely,Yes,77.45454545454547,High,3.25,High
+702,Research & Development,Research Scientist,3348,33,Yes,10,Travel_Frequently,Yes,76.46620230743454,High,2.0,Low
+704,Research & Development,Laboratory Technician,1281,35,No,1,Non-Travel,No,45.732825889223996,Medium,2.75,Medium
+705,Research & Development,Research Scientist,2819,23,No,3,Travel_Rarely,No,44.526257839054054,Medium,2.5,Medium
+707,Sales,Sales Executive,4851,25,No,3,Travel_Rarely,No,36.39662023074345,Medium,3.25,High
+709,Sales,Sales Executive,4028,38,No,7,Travel_Rarely,No,31.4800852123127,Low,3.25,High
+710,Research & Development,Research Scientist,2720,29,No,10,Travel_Frequently,No,43.656589592608555,Medium,2.5,Medium
+712,Sales,Sales Executive,8120,48,No,2,Travel_Rarely,No,38.72940303509024,Medium,2.75,Medium
+714,Sales,Sales Executive,4647,27,Yes,6,Travel_Frequently,No,62.02881899564364,Medium,3.75,High
+715,Research & Development,Research Scientist,4680,37,No,1,Travel_Rarely,No,38.98537507779214,Medium,3.75,High
+716,Research & Development,Laboratory Technician,3221,50,Yes,20,Travel_Rarely,No,60.72430465795395,Medium,3.5,High
+717,Research & Development,Healthcare Representative,8621,34,No,8,Travel_Rarely,No,27.251663554981093,Low,3.0,Medium
+720,Sales,Sales Executive,4577,24,No,2,Travel_Rarely,Yes,45.21188185169228,Medium,2.5,Medium
+721,Research & Development,Healthcare Representative,4553,39,No,20,Travel_Rarely,No,32.60711379194792,Low,3.0,Medium
+722,Sales,Sales Executive,5396,32,No,10,Travel_Rarely,No,29.679137345014123,Low,3.25,High
+723,Sales,Sales Executive,6796,50,Yes,4,Travel_Frequently,Yes,69.47242567858682,High,2.75,Medium
+724,Research & Development,Healthcare Representative,7625,38,No,9,Travel_Rarely,No,28.562879984680933,Low,3.0,Medium
+725,Research & Development,Manufacturing Director,7412,27,No,9,Travel_Rarely,No,32.479654363540625,Low,2.5,Medium
+727,Research & Development,Research Director,11159,32,No,7,Travel_Rarely,No,22.092249509311124,Low,3.25,High
+728,Sales,Sales Executive,4960,47,No,7,Travel_Rarely,No,33.889487289961224,Low,2.75,Medium
+729,Sales,Sales Executive,10475,40,Yes,18,Travel_Frequently,No,63.44726889750586,Medium,2.5,Medium
+730,Research & Development,Research Director,14814,53,No,5,Travel_Rarely,No,17.280506486667623,Low,3.25,High
+731,Human Resources,Manager,19141,41,No,21,Travel_Rarely,No,17.038632773229935,Low,2.5,Medium
+732,Sales,Sales Executive,5405,60,No,2,Travel_Rarely,No,47.75819809469098,Medium,2.0,Low
+733,Research & Development,Manufacturing Director,8793,27,No,9,Travel_Frequently,No,35.661592225573266,Medium,2.5,Medium
+734,Human Resources,Manager,19189,41,No,22,Travel_Rarely,No,13.339077983627748,Low,3.0,Medium
+738,Sales,Sales Representative,3875,50,No,2,Travel_Rarely,No,42.49968883144239,Medium,3.0,Medium
+741,Research & Development,Research Scientist,2216,28,Yes,7,Travel_Rarely,Yes,74.77464215615875,High,1.75,Low
+742,Research & Development,Research Director,11713,36,No,8,Non-Travel,No,23.635645555076838,Low,2.25,Low
+743,Research & Development,Manufacturing Director,7861,38,Yes,1,Travel_Rarely,No,68.43400832974294,High,3.25,High
+744,Research & Development,Laboratory Technician,3708,44,No,5,Non-Travel,No,35.992268658145434,Medium,2.0,Low
+746,Sales,Sales Executive,13770,47,Yes,22,Travel_Frequently,No,55.473095887787835,Medium,3.0,Medium
+747,Sales,Sales Executive,5304,30,No,8,Travel_Rarely,No,31.61843554023649,Low,3.0,Medium
+749,Sales,Sales Representative,2642,29,No,1,Travel_Rarely,No,47.12291158025755,Medium,3.0,Medium
+752,Research & Development,Research Scientist,2759,42,Yes,2,Travel_Frequently,Yes,77.15070132605678,High,3.25,High
+754,Sales,Sales Executive,6804,43,No,2,Travel_Frequently,No,41.82553018335009,Medium,3.25,High
+757,Research & Development,Healthcare Representative,6142,34,No,5,Travel_Rarely,No,32.33340514146201,Low,2.75,Medium
+758,Research & Development,Laboratory Technician,2500,23,No,4,Travel_Rarely,No,41.94621571161856,Medium,2.5,Medium
+760,Human Resources,Human Resources,6389,39,No,8,Travel_Rarely,No,33.82641581693714,Low,2.5,Medium
+762,Research & Development,Healthcare Representative,11103,56,No,10,Travel_Rarely,No,23.98415433960458,Low,3.0,Medium
+763,Research & Development,Research Scientist,2342,40,Yes,4,Travel_Rarely,No,68.51785628799848,High,3.0,Medium
+764,Research & Development,Healthcare Representative,6811,27,No,7,Travel_Rarely,No,36.907223897745226,Medium,2.0,Low
+766,Sales,Sales Representative,2297,29,No,2,Travel_Rarely,No,44.57709799415961,Medium,3.0,Medium
+769,Research & Development,Laboratory Technician,2450,53,No,2,Travel_Rarely,No,40.739312556848105,Medium,3.5,High
+771,Research & Development,Healthcare Representative,5093,35,No,1,Non-Travel,No,38.89621331801427,Medium,3.0,Medium
+772,Research & Development,Laboratory Technician,5309,32,No,10,Travel_Frequently,No,38.43003494662263,Medium,2.75,Medium
+773,Research & Development,Research Scientist,3057,38,Yes,1,Travel_Rarely,No,78.39475321939777,High,2.75,Medium
+775,Research & Development,Manufacturing Director,5121,34,No,0,Travel_Rarely,No,52.31389726650391,Medium,2.25,Low
+776,Sales,Manager,16856,52,No,34,Travel_Rarely,No,20.04679496385658,Low,2.5,Medium
+780,Research & Development,Research Scientist,2686,33,Yes,10,Travel_Rarely,Yes,63.246804538273736,Medium,3.25,High
+781,Sales,Sales Executive,6180,25,No,6,Travel_Rarely,No,30.465196993633015,Low,3.0,Medium
+783,Sales,Sales Representative,6632,45,No,8,Travel_Rarely,No,35.324692421848816,Medium,2.25,Low
+784,Research & Development,Research Scientist,3505,23,No,2,Travel_Rarely,No,44.80496912250467,Medium,2.75,Medium
+785,Sales,Sales Executive,6397,47,Yes,5,Travel_Frequently,Yes,65.17952032170041,High,3.0,Medium
+786,Sales,Sales Executive,6274,34,No,6,Travel_Rarely,No,26.705084015510554,Low,3.5,High
+787,Research & Development,Manager,19859,55,Yes,5,Travel_Rarely,Yes,44.275216621188186,Medium,2.75,Medium
+789,Sales,Sales Executive,7587,36,No,10,Non-Travel,No,32.703815405237215,Low,1.75,Low
+791,Research & Development,Research Scientist,4258,52,No,4,Non-Travel,No,27.359112451529512,Low,3.5,High
+792,Research & Development,Laboratory Technician,4364,26,No,2,Travel_Frequently,No,52.310474412370155,Medium,2.25,Low
+793,Research & Development,Healthcare Representative,4335,29,No,8,Travel_Rarely,No,36.530470582603286,Medium,2.5,Medium
+796,Sales,Sales Executive,5326,26,No,4,Travel_Rarely,Yes,40.04401838288095,Medium,2.25,Low
+797,Research & Development,Research Scientist,3280,34,No,4,Travel_Rarely,No,35.46481401694672,Medium,3.25,High
+799,Research & Development,Manufacturing Director,5485,54,Yes,5,Travel_Rarely,No,63.198334051414626,Medium,2.75,Medium
+800,Sales,Sales Executive,4342,27,No,4,Travel_Frequently,No,39.06670975154387,Medium,3.25,High
+802,Research & Development,Research Scientist,2782,37,Yes,5,Travel_Rarely,No,68.5749676863421,High,2.5,Medium
+803,Research & Development,Manufacturing Director,5980,38,Yes,15,Travel_Frequently,No,71.18303892000574,High,2.25,Low
+804,Research & Development,Research Scientist,4381,34,No,6,Travel_Rarely,No,38.28809421226483,Medium,2.25,Low
+805,Sales,Sales Representative,2572,35,No,3,Travel_Rarely,No,44.85142898176074,Medium,2.5,Medium
+806,Research & Development,Laboratory Technician,3833,30,No,2,Travel_Rarely,No,44.37316290870793,Medium,2.75,Medium
+807,Research & Development,Healthcare Representative,4244,40,No,8,Travel_Frequently,No,38.01390684092107,Medium,3.0,Medium
+808,Sales,Sales Executive,6500,34,No,3,Travel_Rarely,No,39.68028627507301,Medium,2.5,Medium
+809,Research & Development,Manager,18430,42,No,24,Travel_Frequently,No,21.156469912394087,Low,2.75,Medium
+811,Research & Development,Laboratory Technician,1601,23,Yes,0,Travel_Rarely,Yes,83.31155153430036,High,2.75,Medium
+812,Research & Development,Laboratory Technician,2694,24,No,1,Non-Travel,No,45.690818133946095,Medium,2.5,Medium
+813,Research & Development,Laboratory Technician,3149,52,No,5,Travel_Rarely,No,32.63727320599358,Low,3.25,High
+815,Research & Development,Research Director,17639,50,No,4,Travel_Rarely,No,18.37962564028915,Low,3.0,Medium
+816,Research & Development,Laboratory Technician,2319,29,Yes,1,Travel_Rarely,Yes,84.82086265498589,High,2.0,Low
+817,Research & Development,Research Director,11691,33,No,13,Travel_Rarely,No,21.391880894250566,Low,3.25,High
+819,Sales,Sales Executive,5324,33,No,3,Travel_Rarely,Yes,44.86483316578103,Medium,2.0,Low
+820,Research & Development,Manager,16752,47,Yes,26,Travel_Rarely,No,46.54734549284312,Medium,3.0,Medium
+823,Research & Development,Manufacturing Director,5228,36,No,9,Travel_Rarely,No,33.53667001771267,Low,2.75,Medium
+824,Research & Development,Research Scientist,2700,29,No,10,Travel_Rarely,No,33.22837378524582,Low,3.25,High
+825,Research & Development,Research Director,19246,58,Yes,31,Travel_Rarely,Yes,43.264038489156974,Medium,3.0,Medium
+826,Research & Development,Research Scientist,2506,35,No,2,Travel_Rarely,No,40.66558954473647,Medium,3.5,High
+827,Research & Development,Manufacturing Director,6062,42,Yes,4,Travel_Rarely,No,61.8023600938293,Medium,3.25,High
+828,Research & Development,Research Scientist,4382,28,No,2,Travel_Rarely,Yes,43.65041409354206,Medium,2.75,Medium
+829,Human Resources,Human Resources,2143,36,No,5,Travel_Rarely,No,37.59801809564843,Medium,2.75,Medium
+830,Research & Development,Manufacturing Director,6162,32,No,14,Travel_Rarely,No,32.30707549427929,Low,2.75,Medium
+832,Research & Development,Laboratory Technician,5094,40,No,1,Travel_Frequently,No,54.34944229020059,Medium,2.25,Low
+833,Research & Development,Manufacturing Director,6877,30,Yes,0,Travel_Rarely,No,76.36579060749678,High,2.75,Medium
+834,Research & Development,Research Scientist,2274,45,No,1,Travel_Rarely,No,51.24374072478338,Medium,2.5,Medium
+836,Research & Development,Manufacturing Director,4434,42,No,9,Travel_Rarely,No,38.218320647230605,Medium,2.25,Low
+837,Research & Development,Healthcare Representative,6288,38,No,4,Travel_Frequently,No,49.2321078079372,Medium,1.5,Disengaged
+838,Research & Development,Research Scientist,2553,34,No,5,Travel_Frequently,No,40.24007851022069,Medium,3.0,Medium
+840,Sales,Sales Executive,7654,49,No,9,Travel_Rarely,Yes,24.888338359902342,Low,3.5,High
+842,Sales,Sales Executive,5160,55,No,9,Travel_Rarely,Yes,31.80800899995213,Low,3.0,Medium
+843,Research & Development,Research Director,17159,43,No,4,Travel_Rarely,No,24.46608262722007,Low,2.25,Low
+844,Research & Development,Research Director,12808,27,Yes,9,Travel_Rarely,No,51.73955191727704,Medium,3.0,Medium
+845,Research & Development,Manufacturing Director,10221,35,No,8,Travel_Rarely,No,23.32710996218105,Low,3.25,High
+846,Sales,Sales Executive,4779,28,Yes,8,Travel_Rarely,No,65.94595241514673,High,2.5,Medium
+847,Human Resources,Human Resources,3737,34,No,3,Travel_Rarely,No,41.49954521518502,Medium,2.75,Medium
+848,Research & Development,Research Scientist,2366,26,Yes,8,Travel_Frequently,Yes,72.30444252956102,High,2.75,Medium
+850,Research & Development,Research Scientist,1706,27,No,0,Non-Travel,No,44.536957250227395,Medium,3.25,High
+851,Sales,Manager,16307,51,No,20,Travel_Rarely,No,22.587725597204273,Low,2.25,Low
+852,Research & Development,Healthcare Representative,5933,44,No,5,Travel_Rarely,No,32.60854995452152,Low,2.75,Medium
+854,Research & Development,Research Scientist,3424,25,No,4,Travel_Rarely,No,44.366149648140166,Medium,2.0,Low
+855,Sales,Sales Executive,4037,33,No,9,Travel_Rarely,No,38.74096414380775,Medium,2.25,Low
+856,Research & Development,Research Scientist,2559,35,No,6,Travel_Rarely,No,42.504906888793144,Medium,2.0,Low
+857,Sales,Sales Executive,6201,36,Yes,18,Travel_Rarely,No,62.25573268227297,Medium,2.75,Medium
+859,Sales,Sales Executive,4403,32,No,5,Travel_Rarely,No,34.6227679640002,Low,2.75,Medium
+861,Research & Development,Research Scientist,3761,30,No,5,Travel_Frequently,No,42.286131456747576,Medium,2.5,Medium
+862,Sales,Sales Executive,10934,53,Yes,5,Travel_Rarely,No,57.84300349466227,Medium,2.5,Medium
+864,Sales,Sales Executive,10761,45,Yes,5,Travel_Rarely,No,56.25257312461105,Medium,2.75,Medium
+865,Research & Development,Research Scientist,5175,32,No,5,Travel_Rarely,No,31.788261764565085,Low,3.0,Medium
+867,Research & Development,Manufacturing Director,13826,52,No,9,Travel_Frequently,No,25.399372875676196,Low,3.0,Medium
+868,Sales,Sales Executive,6334,37,No,1,Travel_Rarely,No,42.262458710326015,Medium,3.0,Medium
+869,Human Resources,Human Resources,4936,28,No,5,Travel_Rarely,No,33.9210828665805,Low,2.75,Medium
+872,Research & Development,Manufacturing Director,4775,22,No,2,Travel_Rarely,No,43.133036526401455,Medium,2.75,Medium
+874,Research & Development,Laboratory Technician,2818,44,Yes,3,Travel_Rarely,No,72.70939250323136,High,2.75,Medium
+875,Research & Development,Research Scientist,2515,42,Yes,2,Travel_Frequently,No,79.29010483986787,High,3.0,Medium
+878,Human Resources,Human Resources,2342,36,No,5,Travel_Rarely,No,44.60876537890756,Medium,1.75,Low
+879,Sales,Sales Executive,4194,25,Yes,5,Travel_Rarely,No,66.71609459524153,High,2.5,Medium
+880,Research & Development,Manufacturing Director,10685,35,Yes,17,Travel_Rarely,No,54.53444396572359,Medium,3.0,Medium
+881,Research & Development,Research Scientist,2022,35,Yes,10,Travel_Frequently,Yes,72.75731246110394,High,2.75,Medium
+882,Research & Development,Laboratory Technician,2314,32,No,3,Non-Travel,No,32.91835415769065,Low,3.5,High
+885,Sales,Sales Executive,4256,25,No,5,Travel_Rarely,No,36.63447268897506,Medium,2.5,Medium
+887,Research & Development,Research Scientist,3580,49,No,4,Travel_Rarely,No,40.52441476375125,Medium,2.5,Medium
+888,Research & Development,Laboratory Technician,3162,24,No,5,Non-Travel,No,34.89288620805209,Low,2.25,Low
+889,Sales,Sales Executive,6524,32,No,10,Travel_Frequently,No,38.648690698453734,Medium,2.5,Medium
+893,Sales,Sales Representative,2899,38,No,2,Travel_Rarely,No,49.23912106850496,Medium,2.25,Low
+894,Research & Development,Laboratory Technician,5231,42,Yes,5,Travel_Rarely,No,59.89635693427163,Medium,3.25,High
+895,Research & Development,Research Scientist,2356,31,Yes,6,Travel_Rarely,No,61.86306189860693,Medium,3.5,High
+896,Sales,Sales Representative,2800,29,Yes,3,Travel_Rarely,Yes,74.55127100387764,High,2.5,Medium
+897,Sales,Sales Executive,11836,53,No,2,Travel_Rarely,No,33.83735458853943,Low,2.75,Medium
+899,Research & Development,Manufacturing Director,10903,35,No,13,Travel_Rarely,No,26.06563262961367,Low,2.75,Medium
+900,Sales,Sales Representative,2973,37,No,5,Travel_Frequently,No,37.868974101201594,Medium,3.25,High
+901,Research & Development,Research Director,14275,53,No,12,Travel_Rarely,No,16.171908660060318,Low,3.5,High
+902,Research & Development,Healthcare Representative,5562,43,No,5,Travel_Frequently,No,34.46060127339749,Low,3.25,High
+903,Sales,Sales Executive,4537,47,Yes,7,Travel_Rarely,No,60.809995691512285,Medium,3.25,High
+904,Sales,Sales Executive,7642,37,Yes,10,Non-Travel,No,58.99504523912107,Medium,2.25,Low
+905,Research & Development,Manager,17924,50,No,31,Non-Travel,No,17.27715544066255,Low,2.0,Low
+909,Human Resources,Human Resources,5204,39,No,5,Travel_Rarely,No,29.93190195796831,Low,3.25,High
+910,Human Resources,Human Resources,2277,33,Yes,4,Travel_Rarely,No,66.78524582316052,High,3.25,High
+911,Research & Development,Laboratory Technician,2795,32,Yes,1,Travel_Rarely,Yes,82.37603523385515,High,2.25,Low
+912,Research & Development,Laboratory Technician,2532,29,No,4,Travel_Rarely,No,41.90408827612619,Medium,2.5,Medium
+913,Research & Development,Research Scientist,2559,44,Yes,8,Travel_Rarely,No,70.68672507061133,High,2.25,Low
+916,Sales,Sales Executive,4908,28,No,4,Travel_Rarely,No,36.95794437263631,Medium,2.75,Medium
+918,Research & Development,Laboratory Technician,2380,58,Yes,1,Travel_Frequently,Yes,82.46782995835129,High,3.0,Medium
+920,Research & Development,Manufacturing Director,4765,43,No,1,Travel_Rarely,No,47.96438316817464,Medium,2.5,Medium
+922,Sales,Sales Representative,2044,20,No,2,Travel_Rarely,Yes,48.54653166738475,Medium,2.5,Medium
+923,Research & Development,Research Scientist,2693,21,No,1,Travel_Rarely,Yes,45.23758916175978,Medium,3.25,High
+924,Research & Development,Healthcare Representative,6586,36,Yes,16,Travel_Rarely,No,59.93070515582365,Medium,3.0,Medium
+925,Sales,Sales Representative,3294,47,Yes,3,Travel_Rarely,No,70.26456508210063,High,3.0,Medium
+926,Research & Development,Manufacturing Director,4171,22,Yes,3,Travel_Rarely,Yes,69.11001005313801,High,3.0,Medium
+927,Research & Development,Laboratory Technician,2778,41,Yes,7,Travel_Rarely,Yes,70.39841543396047,High,2.25,Low
+930,Research & Development,Research Scientist,2377,28,No,2,Travel_Rarely,No,44.4717794054287,Medium,3.0,Medium
+932,Research & Development,Laboratory Technician,2404,39,Yes,2,Travel_Rarely,Yes,79.89077983627747,High,2.25,Low
+933,Research & Development,Research Scientist,2318,27,No,1,Travel_Rarely,No,49.367633682799564,Medium,2.75,Medium
+934,Research & Development,Laboratory Technician,2008,34,No,1,Travel_Rarely,No,51.593925032313656,Medium,2.5,Medium
+936,Sales,Sales Executive,6244,42,No,5,Travel_Rarely,No,32.199123940830106,Low,2.75,Medium
+939,Research & Development,Research Scientist,2799,33,Yes,3,Travel_Rarely,No,76.3707693044186,High,2.25,Low
+940,Research & Development,Healthcare Representative,10552,58,Yes,6,Travel_Rarely,No,58.34589975585237,Medium,2.5,Medium
+941,Sales,Sales Representative,2329,31,No,7,Travel_Rarely,No,37.35315237684907,Medium,2.75,Medium
+942,Research & Development,Healthcare Representative,4014,35,Yes,10,Travel_Rarely,No,63.316697783522436,Medium,3.0,Medium
+944,Research & Development,Laboratory Technician,7403,49,No,26,Travel_Rarely,No,36.12786634113648,Medium,2.0,Low
+945,Research & Development,Research Scientist,2259,48,No,0,Travel_Rarely,No,50.6271243238068,Medium,3.0,Medium
+947,Sales,Sales Executive,6932,31,No,9,Non-Travel,No,24.47520225956245,Low,3.0,Medium
+949,Research & Development,Research Scientist,4678,36,No,6,Travel_Rarely,No,32.44255349705586,Low,3.0,Medium
+950,Research & Development,Research Director,13582,38,No,15,Travel_Rarely,No,22.538776389487293,Low,2.75,Medium
+951,Research & Development,Laboratory Technician,2332,32,No,3,Non-Travel,No,40.16738474795347,Medium,2.5,Medium
+952,Sales,Sales Representative,2413,25,Yes,1,Travel_Rarely,Yes,81.06074967686342,High,2.5,Medium
+954,Sales,Sales Executive,9705,40,No,1,Travel_Rarely,No,46.915505768586335,Medium,1.75,Low
+956,Sales,Sales Executive,4294,26,No,7,Travel_Frequently,No,43.4026281775097,Medium,2.25,Low
+957,Research & Development,Laboratory Technician,4721,41,Yes,18,Travel_Rarely,No,64.20412657379482,Medium,2.75,Medium
+958,Research & Development,Laboratory Technician,2519,36,No,11,Travel_Rarely,No,35.284838910431326,Medium,3.0,Medium
+959,Sales,Sales Representative,2121,19,Yes,1,Travel_Rarely,Yes,77.80879888936761,High,3.0,Medium
+960,Research & Development,Laboratory Technician,2973,20,No,1,Travel_Rarely,Yes,53.95988319211068,Medium,2.0,Low
+961,Research & Development,Healthcare Representative,5855,31,Yes,9,Travel_Rarely,No,60.893053760352345,Medium,3.0,Medium
+964,Research & Development,Research Scientist,3617,40,Yes,1,Travel_Frequently,No,80.83934128009957,High,3.0,Medium
+966,Research & Development,Manufacturing Director,6725,32,No,8,Travel_Rarely,No,31.565895926085503,Low,2.75,Medium
+967,Sales,Sales Executive,10325,36,Yes,16,Travel_Rarely,Yes,55.00837761501269,Medium,3.0,Medium
+969,Research & Development,Healthcare Representative,6949,33,No,5,Travel_Rarely,No,31.271003877638947,Low,2.75,Medium
+970,Sales,Sales Executive,10609,37,No,14,Travel_Rarely,Yes,33.725405715927046,Low,1.75,Low
+972,Research & Development,Laboratory Technician,4447,45,No,9,Non-Travel,No,31.38302455838001,Low,2.5,Medium
+974,Sales,Sales Representative,2157,29,No,3,Travel_Frequently,No,44.94322370625689,Medium,3.25,High
+975,Sales,Sales Executive,4601,35,No,5,Travel_Rarely,No,32.54392263870937,Low,3.0,Medium
+976,Research & Development,Manager,17099,52,No,9,Travel_Rarely,No,14.272344296040979,Low,3.25,High
+977,Research & Development,Research Scientist,2479,58,No,1,Travel_Rarely,Yes,45.51931638661497,Medium,3.25,High
+981,Sales,Manager,14852,53,No,17,Travel_Rarely,No,17.230480157020438,Low,3.25,High
+982,Sales,Sales Executive,7264,30,No,8,Travel_Rarely,No,27.21994829814735,Low,3.25,High
+983,Sales,Sales Executive,5666,38,Yes,5,Non-Travel,No,54.3236871080473,Medium,3.25,High
+984,Sales,Sales Executive,7823,35,No,10,Travel_Rarely,No,24.66585284120829,Low,3.5,High
+985,Sales,Sales Executive,7880,39,No,8,Travel_Rarely,No,30.045358801282973,Low,2.75,Medium
+986,Sales,Sales Executive,13194,40,Yes,1,Non-Travel,Yes,61.867753363014025,Medium,2.5,Medium
+987,Research & Development,Manufacturing Director,5067,47,Yes,19,Travel_Frequently,No,63.29407822298817,Medium,3.5,High
+990,Sales,Sales Executive,5079,36,No,7,Non-Travel,No,28.732825889223996,Low,2.75,Medium
+991,Research & Development,Research Scientist,2321,31,Yes,3,Non-Travel,Yes,72.00004787208579,High,2.25,Low
+992,Sales,Manager,17444,33,No,10,Non-Travel,No,8.818157882138925,Low,3.25,High
+994,Research & Development,Research Scientist,2404,29,Yes,0,Travel_Rarely,Yes,84.07259801809566,High,2.5,Medium
+995,Research & Development,Research Scientist,3452,33,No,3,Travel_Rarely,No,40.05656086935708,Medium,3.0,Medium
+996,Research & Development,Laboratory Technician,2270,45,No,5,Travel_Rarely,No,31.97627938149265,Low,3.5,High
+997,Research & Development,Research Director,17399,50,No,5,Travel_Rarely,No,13.87739958830006,Low,3.25,High
+998,Research & Development,Healthcare Representative,5488,33,Yes,6,Travel_Frequently,No,66.37620278615539,High,3.0,Medium
+999,Research & Development,Research Director,19419,41,No,18,Travel_Frequently,No,19.854468859208197,Low,2.75,Medium
+1001,Research & Development,Laboratory Technician,2811,27,No,2,Travel_Rarely,No,45.71860787974533,Medium,2.75,Medium
+1002,Research & Development,Laboratory Technician,3633,45,Yes,9,Non-Travel,No,60.636459380535214,Medium,2.75,Medium
+1003,Sales,Sales Executive,4163,47,Yes,9,Travel_Rarely,No,59.48417827564747,Medium,3.5,High
+1004,Research & Development,Research Scientist,2132,30,Yes,5,Travel_Rarely,Yes,69.43068121978075,High,2.5,Medium
+1005,Research & Development,Manufacturing Director,13973,50,Yes,12,Travel_Rarely,No,48.38766815070132,Medium,3.25,High
+1006,Research & Development,Research Scientist,2684,38,No,2,Travel_Frequently,No,50.88580113935565,Medium,2.75,Medium
+1007,Research & Development,Manufacturing Director,10845,46,No,8,Travel_Rarely,No,22.505624970079946,Low,3.25,High
+1009,Research & Development,Manufacturing Director,4377,24,No,4,Travel_Rarely,No,35.838814687155924,Medium,3.0,Medium
+1010,Research & Development,Laboratory Technician,3743,35,Yes,4,Travel_Rarely,Yes,73.94619177557567,High,2.0,Low
+1011,Research & Development,Manufacturing Director,4148,31,No,4,Travel_Frequently,No,44.7766527837618,Medium,2.5,Medium
+1012,Research & Development,Research Scientist,1051,18,No,0,Non-Travel,No,47.21743501364355,Medium,3.0,Medium
+1013,Research & Development,Manufacturing Director,10739,54,No,10,Travel_Rarely,No,24.46335391833022,Low,3.0,Medium
+1014,Research & Development,Healthcare Representative,10388,35,Yes,16,Travel_Rarely,No,56.74362104456891,Medium,2.75,Medium
+1015,Research & Development,Research Director,11416,30,Yes,8,Travel_Rarely,No,59.02664081574035,Medium,2.25,Low
+1016,Research & Development,Research Scientist,2600,20,Yes,1,Travel_Rarely,Yes,80.81456747570492,High,2.5,Medium
+1017,Research & Development,Laboratory Technician,2422,30,No,3,Travel_Frequently,Yes,50.0489013356312,Medium,2.5,Medium
+1018,Research & Development,Manufacturing Director,5472,26,No,8,Travel_Rarely,No,25.94272104935612,Low,3.75,High
+1019,Research & Development,Laboratory Technician,2451,22,No,4,Travel_Rarely,No,49.28345061994351,Medium,1.5,Disengaged
+1022,Research & Development,Healthcare Representative,4240,48,No,2,Travel_Rarely,No,47.47371822490306,Medium,2.25,Low
+1024,Research & Development,Healthcare Representative,10999,48,No,15,Travel_Rarely,No,25.93925032313658,Low,2.75,Medium
+1025,Research & Development,Manufacturing Director,5003,41,No,2,Travel_Rarely,No,39.196514912154726,Medium,3.25,High
+1026,Research & Development,Manufacturing Director,12742,39,No,21,Travel_Rarely,No,20.00825793479822,Low,3.25,High
+1027,Research & Development,Manufacturing Director,4227,27,No,3,Travel_Rarely,No,40.8544688592082,Medium,2.75,Medium
+1028,Research & Development,Laboratory Technician,3917,35,No,3,Travel_Rarely,No,41.262578390540476,Medium,2.75,Medium
+1029,Sales,Manager,18303,42,No,1,Travel_Rarely,No,22.86911771745895,Low,3.5,High
+1030,Research & Development,Laboratory Technician,2380,50,No,1,Travel_Rarely,No,49.28601177653311,Medium,2.75,Medium
+1032,Research & Development,Manufacturing Director,13726,59,Yes,5,Travel_Rarely,No,50.53102111158984,Medium,3.0,Medium
+1033,Research & Development,Healthcare Representative,4777,37,No,1,Travel_Rarely,Yes,57.0394944707741,Medium,1.25,Disengaged
+1034,Research & Development,Healthcare Representative,6385,55,Yes,8,Travel_Frequently,No,67.01349992819186,High,2.75,Medium
+1035,Research & Development,Research Director,19973,41,No,21,Non-Travel,No,12.761501268610276,Low,2.25,Low
+1036,Sales,Sales Executive,6861,38,Yes,1,Travel_Rarely,No,71.56867250706114,High,3.0,Medium
+1037,Sales,Sales Executive,4969,26,No,2,Non-Travel,Yes,45.15036622145628,Medium,1.75,Low
+1038,Sales,Manager,19845,52,No,32,Travel_Rarely,Yes,17.930011010579733,Low,2.25,Low
+1039,Sales,Sales Executive,13320,44,Yes,12,Travel_Rarely,No,45.610967494853746,Medium,3.75,High
+1040,Sales,Sales Executive,6347,50,No,18,Non-Travel,No,23.427162621475418,Low,3.25,High
+1042,Research & Development,Laboratory Technician,2743,36,No,17,Travel_Rarely,Yes,36.8081286801666,Medium,2.75,Medium
+1043,Research & Development,Manufacturing Director,10880,39,Yes,21,Travel_Frequently,No,61.09591172387381,Medium,2.75,Medium
+1044,Sales,Sales Representative,2342,33,No,2,Non-Travel,No,43.15421992436211,Medium,2.5,Medium
+1045,Sales,Manager,17650,45,No,9,Travel_Rarely,No,9.910598879793193,Low,3.75,High
+1046,Research & Development,Laboratory Technician,4025,32,No,8,Non-Travel,No,26.48403465939011,Low,3.25,High
+1047,Sales,Sales Executive,9725,34,No,15,Travel_Rarely,No,25.79826703049452,Low,3.0,Medium
+1048,Sales,Manager,11904,59,Yes,6,Travel_Rarely,No,56.56601560629997,Medium,2.5,Medium
+1049,Human Resources,Human Resources,2177,45,No,6,Travel_Rarely,No,39.37143951361961,Medium,2.5,Medium
+1050,Sales,Sales Executive,7525,53,No,15,Travel_Frequently,No,37.33089185695822,Medium,2.5,Medium
+1052,Research & Development,Laboratory Technician,4834,36,No,1,Travel_Rarely,Yes,49.69172770357604,Medium,2.25,Low
+1053,Research & Development,Research Scientist,2042,26,Yes,3,Travel_Frequently,Yes,84.18552826846667,High,2.0,Low
+1055,Sales,Sales Representative,2220,34,Yes,1,Travel_Rarely,No,77.67846713581311,High,3.0,Medium
+1056,Sales,Sales Representative,1052,28,No,1,Travel_Rarely,No,49.21611853128441,Medium,3.0,Medium
+1060,Research & Development,Research Scientist,2821,38,No,2,Travel_Frequently,No,48.88726123797215,Medium,3.0,Medium
+1061,Research & Development,Research Director,19237,50,Yes,8,Travel_Rarely,No,46.91225046675284,Medium,2.5,Medium
+1062,Research & Development,Healthcare Representative,4107,37,No,4,Travel_Rarely,No,38.01244674230457,Medium,2.75,Medium
+1066,Sales,Sales Executive,8396,40,No,7,Travel_Rarely,No,33.00241754033223,Low,2.25,Low
+1068,Research & Development,Research Scientist,2007,26,No,5,Travel_Frequently,No,46.413423332854606,Medium,2.25,Low
+1069,Research & Development,Research Director,19627,46,No,2,Travel_Rarely,No,18.12609507396237,Low,3.5,High
+1070,Sales,Sales Executive,10686,54,No,9,Travel_Rarely,No,26.351309301546273,Low,2.75,Medium
+1071,Research & Development,Research Scientist,2942,56,No,5,Travel_Frequently,No,43.36433050888028,Medium,2.5,Medium
+1073,Research & Development,Manufacturing Director,8858,36,No,14,Travel_Rarely,No,26.939657235865766,Low,3.0,Medium
+1074,Research & Development,Manager,16756,55,No,9,Non-Travel,No,15.178443199770216,Low,2.5,Medium
+1076,Sales,Sales Executive,10798,43,No,1,Travel_Rarely,No,36.385681459141175,Medium,3.0,Medium
+1077,Sales,Sales Representative,2323,20,Yes,2,Travel_Frequently,Yes,75.90650581645842,High,3.5,High
+1079,Research & Development,Laboratory Technician,1416,21,No,1,Travel_Rarely,Yes,56.00964622528603,Medium,2.0,Low
+1080,Research & Development,Research Scientist,4615,46,Yes,16,Travel_Rarely,No,66.1618555220451,High,2.5,Medium
+1081,Research & Development,Research Scientist,2461,51,Yes,10,Travel_Rarely,Yes,67.17937670544306,High,2.75,Medium
+1082,Research & Development,Healthcare Representative,8722,28,No,10,Non-Travel,Yes,31.209607927617412,Low,1.75,Low
+1083,Research & Development,Laboratory Technician,3955,26,No,5,Travel_Rarely,No,42.48527933362057,Medium,1.75,Low
+1084,Research & Development,Manufacturing Director,9957,30,No,6,Travel_Rarely,No,30.947388577720332,Low,2.25,Low
+1085,Research & Development,Research Scientist,3376,41,No,10,Travel_Rarely,No,34.15661352865144,Low,3.0,Medium
+1088,Research & Development,Healthcare Representative,8823,38,No,19,Travel_Rarely,No,30.622097754799178,Low,2.5,Medium
+1092,Research & Development,Healthcare Representative,10322,40,No,11,Travel_Rarely,No,26.830508880271914,Low,2.75,Medium
+1094,Research & Development,Laboratory Technician,4621,27,No,3,Non-Travel,No,40.790320264253914,Medium,2.0,Low
+1096,Research & Development,Manufacturing Director,10976,55,No,3,Travel_Frequently,No,35.1513475992149,Medium,3.0,Medium
+1097,Research & Development,Research Scientist,3660,28,No,8,Travel_Rarely,No,31.964550720474893,Low,3.25,High
+1098,Human Resources,Human Resources,10482,44,No,20,Travel_Rarely,Yes,32.07441715735555,Low,2.0,Low
+1099,Research & Development,Healthcare Representative,7119,33,No,3,Travel_Rarely,No,33.41083824022213,Low,3.25,High
+1100,Sales,Sales Executive,9582,35,Yes,8,Travel_Rarely,Yes,57.804705826032844,Medium,2.75,Medium
+1101,Research & Development,Research Scientist,4508,33,No,13,Travel_Frequently,Yes,43.12090095265451,Medium,2.25,Low
+1102,Research & Development,Laboratory Technician,2207,28,No,4,Travel_Rarely,No,44.15012686102733,Medium,2.25,Low
+1103,Research & Development,Healthcare Representative,7756,34,No,6,Travel_Frequently,No,37.026784431997704,Medium,2.5,Medium
+1105,Sales,Sales Executive,6694,37,Yes,1,Travel_Rarely,No,69.9703432428551,High,3.25,High
+1106,Research & Development,Laboratory Technician,3691,25,Yes,7,Travel_Rarely,Yes,58.28737613097803,Medium,3.75,High
+1107,Research & Development,Laboratory Technician,2377,26,No,1,Travel_Rarely,Yes,52.92632485997415,Medium,2.25,Low
+1108,Research & Development,Research Scientist,2313,33,Yes,2,Travel_Rarely,Yes,81.82876154914071,High,2.0,Low
+1109,Research & Development,Manager,17665,42,No,22,Travel_Rarely,No,17.16357891713342,Low,2.75,Medium
+1111,Research & Development,Laboratory Technician,2596,28,No,1,Travel_Frequently,Yes,59.4561970415051,Medium,2.0,Low
+1113,Sales,Sales Executive,4728,50,Yes,0,Travel_Frequently,Yes,80.55854756091723,High,3.25,High
+1114,Sales,Sales Executive,4302,33,No,3,Travel_Frequently,No,43.93755086409114,Medium,3.0,Medium
+1115,Research & Development,Research Scientist,2979,34,No,0,Non-Travel,No,44.679257025228594,Medium,3.0,Medium
+1116,Research & Development,Manager,16885,48,No,5,Non-Travel,No,13.190435157259802,Low,2.75,Medium
+1117,Sales,Sales Executive,5593,45,No,15,Non-Travel,No,29.874335774809712,Low,2.5,Medium
+1118,Research & Development,Healthcare Representative,10445,52,No,8,Travel_Rarely,No,28.48676336827996,Low,2.5,Medium
+1119,Sales,Sales Executive,8740,38,Yes,8,Travel_Rarely,No,58.913183972425685,Medium,2.75,Medium
+1120,Research & Development,Research Scientist,2514,29,No,7,Travel_Rarely,No,33.473239504045196,Low,3.25,High
+1121,Research & Development,Manufacturing Director,7655,28,No,9,Travel_Rarely,No,30.34156733208866,Low,2.75,Medium
+1124,Sales,Manager,17465,46,No,12,Travel_Rarely,No,19.24505720714252,Low,2.5,Medium
+1125,Sales,Sales Executive,7351,38,No,1,Travel_Rarely,No,40.923596151084304,Medium,3.0,Medium
+1126,Research & Development,Manufacturing Director,10820,43,No,8,Travel_Frequently,No,32.993082483603814,Low,2.5,Medium
+1127,Research & Development,Healthcare Representative,12169,39,No,18,Travel_Frequently,Yes,29.39896596294701,Low,2.75,Medium
+1128,Research & Development,Research Director,19626,40,No,20,Travel_Rarely,No,12.763775192685145,Low,3.0,Medium
+1131,Research & Development,Research Scientist,2070,21,Yes,2,Travel_Rarely,No,74.87593948968357,High,3.0,Medium
+1132,Research & Development,Laboratory Technician,6782,39,No,5,Non-Travel,No,28.309038249796547,Low,2.5,Medium
+1133,Research & Development,Manufacturing Director,7779,36,No,11,Non-Travel,No,25.17832351955575,Low,2.75,Medium
+1135,Sales,Sales Representative,2791,31,No,2,Travel_Frequently,No,45.2903920723826,Medium,3.5,High
+1136,Research & Development,Research Scientist,3201,28,No,5,Travel_Rarely,No,45.29608885059122,Medium,1.5,Disengaged
+1137,Sales,Sales Executive,4968,35,No,5,Travel_Frequently,No,33.42440997654268,Low,3.5,High
+1138,Sales,Sales Executive,13120,49,No,9,Travel_Rarely,No,23.146991239408305,Low,2.75,Medium
+1140,Research & Development,Manufacturing Director,4033,34,No,3,Travel_Frequently,No,44.29168461869884,Medium,3.0,Medium
+1143,Research & Development,Research Scientist,3291,29,No,7,Travel_Frequently,No,41.086696347359855,Medium,2.75,Medium
+1148,Research & Development,Laboratory Technician,4272,42,No,1,Travel_Rarely,No,48.61340897122888,Medium,2.5,Medium
+1150,Research & Development,Manufacturing Director,5056,29,Yes,10,Travel_Rarely,No,65.58128680166595,High,2.5,Medium
+1152,Human Resources,Human Resources,2844,38,No,7,Travel_Rarely,No,31.220618507348362,Low,3.5,High
+1154,Research & Development,Research Scientist,2703,28,Yes,3,Travel_Frequently,No,77.86078797453206,High,2.75,Medium
+1156,Research & Development,Laboratory Technician,1904,18,No,0,Non-Travel,Yes,46.09447556130021,Medium,3.0,Medium
+1157,Sales,Sales Executive,8224,33,Yes,5,Travel_Rarely,Yes,65.04703432428552,High,2.0,Low
+1158,Research & Development,Laboratory Technician,4766,41,Yes,1,Travel_Rarely,No,74.32670304945187,High,3.0,Medium
+1160,Research & Development,Laboratory Technician,2610,31,No,2,Travel_Frequently,Yes,50.98322083393174,Medium,2.75,Medium
+1161,Research & Development,Healthcare Representative,5731,37,No,6,Travel_Rarely,No,31.05629757288525,Low,3.0,Medium
+1162,Research & Development,Research Scientist,2539,27,No,4,Travel_Rarely,No,38.258509263248605,Medium,3.0,Medium
+1163,Sales,Sales Executive,5714,34,No,6,Travel_Rarely,No,34.71504140935421,Low,2.5,Medium
+1164,Human Resources,Human Resources,4323,35,No,5,Travel_Rarely,No,36.54626837091292,Medium,2.5,Medium
+1165,Sales,Sales Executive,7336,29,No,11,Travel_Rarely,Yes,36.21607065919862,Medium,2.0,Low
+1166,Research & Development,Research Director,13499,40,No,18,Travel_Frequently,No,29.466226243477433,Low,2.5,Medium
+1167,Sales,Sales Executive,13758,42,Yes,21,Travel_Frequently,Yes,60.943439130642915,Medium,2.25,Low
+1171,Sales,Sales Executive,5155,42,No,6,Travel_Rarely,No,35.450955048111446,Medium,2.5,Medium
+1172,Research & Development,Laboratory Technician,2258,35,No,8,Travel_Rarely,No,35.628440806165926,Medium,3.0,Medium
+1173,Research & Development,Laboratory Technician,3597,24,No,4,Travel_Rarely,No,36.86567092728231,Medium,3.0,Medium
+1175,Research & Development,Laboratory Technician,2515,28,Yes,1,Travel_Rarely,Yes,77.29010483986788,High,3.0,Medium
+1177,Research & Development,Laboratory Technician,4420,26,No,8,Travel_Rarely,No,32.78220594571305,Low,3.0,Medium
+1179,Sales,Sales Executive,6578,30,No,10,Travel_Rarely,No,31.75941883287855,Low,2.75,Medium
+1180,Research & Development,Research Scientist,4422,40,Yes,1,Travel_Frequently,No,83.41593661735843,High,2.5,Medium
+1182,Research & Development,Manufacturing Director,10274,35,No,7,Travel_Rarely,No,26.89370003351046,Low,2.75,Medium
+1184,Research & Development,Healthcare Representative,5343,34,No,13,Travel_Frequently,No,40.203456364593805,Medium,2.5,Medium
+1185,Research & Development,Laboratory Technician,2376,35,No,2,Travel_Frequently,No,45.836732251424195,Medium,3.5,High
+1188,Sales,Sales Executive,5346,43,No,4,Travel_Rarely,Yes,43.654052372061855,Medium,1.75,Low
+1190,Sales,Sales Representative,2827,32,No,1,Non-Travel,No,45.51572598018096,Medium,2.5,Medium
+1191,Research & Development,Manager,19943,56,No,5,Travel_Rarely,No,14.16463210302073,Low,2.75,Medium
+1192,Research & Development,Laboratory Technician,3131,29,No,10,Travel_Rarely,No,34.47915170663986,Low,3.0,Medium
+1193,Research & Development,Research Scientist,2552,19,No,1,Travel_Rarely,No,50.87775862894347,Medium,2.5,Medium
+1195,Research & Development,Research Scientist,4477,45,Yes,3,Travel_Rarely,No,74.16171190578775,High,2.25,Low
+1196,Research & Development,Manufacturing Director,6474,37,No,14,Travel_Rarely,No,30.078151180046913,Low,3.0,Medium
+1198,Research & Development,Laboratory Technician,3033,20,No,2,Travel_Rarely,No,50.880894250562505,Medium,2.0,Low
+1200,Research & Development,Research Scientist,2936,44,Yes,6,Travel_Rarely,Yes,64.73586576667147,Medium,3.0,Medium
+1201,Research & Development,Manager,18606,53,No,7,Travel_Rarely,No,12.288405380822443,Low,3.25,High
+1202,Research & Development,Research Scientist,2168,29,Yes,5,Travel_Rarely,No,71.20146967303366,High,2.25,Low
+1203,Research & Development,Research Scientist,2853,22,Yes,0,Travel_Frequently,Yes,84.84513380247978,High,3.0,Medium
+1204,Sales,Manager,17048,46,No,26,Travel_Rarely,No,19.794030350902393,Low,2.5,Medium
+1206,Research & Development,Research Scientist,2290,44,No,0,Non-Travel,No,47.40449518885538,Medium,2.75,Medium
+1207,Human Resources,Human Resources,3600,33,No,5,Travel_Rarely,No,35.67990329838671,Medium,2.75,Medium
+1210,Research & Development,Research Scientist,2107,41,No,1,Non-Travel,Yes,55.55450236966825,Medium,1.25,Disengaged
+1211,Sales,Sales Executive,4115,30,No,4,Travel_Rarely,No,39.82009670161329,Medium,2.5,Medium
+1212,Sales,Sales Executive,4327,40,No,0,Travel_Frequently,No,56.54100244147637,Medium,2.5,Medium
+1215,Research & Development,Manager,17856,50,No,2,Travel_Frequently,No,30.912130786538373,Low,2.75,Medium
+1216,Research & Development,Laboratory Technician,3196,28,No,6,Travel_Rarely,No,38.02994398965963,Medium,2.5,Medium
+1217,Research & Development,Research Director,19081,46,No,4,Travel_Rarely,No,16.48125807841448,Low,3.0,Medium
+1218,Sales,Sales Executive,8966,35,Yes,7,Travel_Rarely,No,60.43384077744268,Medium,2.5,Medium
+1219,Research & Development,Laboratory Technician,2210,24,No,1,Travel_Rarely,Yes,51.327995595768115,Medium,2.5,Medium
+1220,Sales,Sales Executive,4539,33,No,10,Travel_Frequently,No,41.26190818133947,Medium,2.5,Medium
+1221,Research & Development,Laboratory Technician,2741,36,No,7,Travel_Rarely,No,38.62894346306669,Medium,2.5,Medium
+1224,Research & Development,Laboratory Technician,3491,30,No,10,Travel_Rarely,No,35.82339987553258,Medium,2.75,Medium
+1225,Research & Development,Research Scientist,4541,44,No,20,Travel_Rarely,No,28.986547943893914,Low,3.5,High
+1226,Sales,Sales Representative,2678,20,No,2,Travel_Rarely,No,40.43915457896501,Medium,3.5,High
+1228,Research & Development,Manufacturing Director,7379,46,No,6,Travel_Rarely,No,27.068552826846666,Low,3.25,High
+1231,Human Resources,Human Resources,6272,42,No,4,Non-Travel,No,26.525898798410648,Low,3.25,High
+1233,Sales,Sales Executive,5220,60,Yes,11,Travel_Rarely,No,59.910838240222134,Medium,3.25,High
+1234,Research & Development,Laboratory Technician,2743,32,No,2,Travel_Frequently,No,52.62631049834842,Medium,2.5,Medium
+1235,Research & Development,Research Scientist,4998,32,Yes,8,Travel_Frequently,No,65.2030973239504,High,3.25,High
+1237,Research & Development,Manufacturing Director,10252,36,Yes,7,Travel_Rarely,No,62.377208099956924,Medium,2.0,Low
+1238,Research & Development,Research Scientist,2781,33,No,14,Travel_Rarely,No,36.75810235051941,Medium,2.75,Medium
+1239,Sales,Sales Executive,6852,40,No,5,Travel_Rarely,No,33.216884484657,Low,2.5,Medium
+1240,Sales,Sales Executive,4950,25,No,4,Travel_Rarely,No,33.26628847718895,Low,3.25,High
+1241,Research & Development,Research Scientist,3579,30,Yes,11,Travel_Rarely,No,63.88936760974676,Medium,3.0,Medium
+1242,Research & Development,Research Director,13191,42,Yes,1,Travel_Frequently,No,75.50806644645508,High,2.0,Low
+1243,Sales,Sales Executive,10377,35,Yes,13,Non-Travel,No,51.75810235051941,Medium,2.75,Medium
+1244,Research & Development,Research Scientist,2235,27,Yes,9,Travel_Rarely,No,74.74962899133516,High,1.75,Low
+1245,Research & Development,Manufacturing Director,10502,54,No,5,Travel_Frequently,No,31.593542055627367,Low,2.75,Medium
+1246,Research & Development,Research Scientist,2011,44,No,10,Travel_Rarely,No,35.95361194887261,Medium,3.0,Medium
+1248,Research & Development,Research Scientist,1859,19,Yes,1,Non-Travel,Yes,78.6082627220068,High,2.25,Low
+1249,Research & Development,Research Scientist,3760,29,No,3,Travel_Rarely,No,41.46926612092489,Medium,2.75,Medium
+1250,Research & Development,Research Director,17779,54,No,10,Travel_Rarely,No,11.558954473646416,Low,3.5,High
+1251,Research & Development,Healthcare Representative,6833,31,Yes,6,Travel_Rarely,No,65.06007946766242,High,2.25,Low
+1252,Research & Development,Healthcare Representative,6812,31,No,10,Travel_Rarely,No,35.08772559720427,Medium,2.25,Low
+1254,Sales,Sales Executive,5171,59,No,6,Travel_Rarely,No,31.79352769400163,Low,3.0,Medium
+1255,Research & Development,Research Director,19740,43,No,8,Travel_Rarely,No,14.431878021925417,Low,2.75,Medium
+1256,Research & Development,Manager,18711,49,No,1,Travel_Rarely,No,29.60472018765858,Low,2.5,Medium
+1257,Research & Development,Research Scientist,3692,36,No,11,Travel_Frequently,No,42.37696873952799,Medium,2.5,Medium
+1258,Research & Development,Laboratory Technician,2559,48,No,1,Travel_Rarely,No,47.23217961606587,Medium,3.0,Medium
+1259,Research & Development,Research Scientist,2517,27,No,5,Travel_Rarely,No,38.92383551151324,Medium,2.5,Medium
+1260,Research & Development,Healthcare Representative,6623,29,Yes,6,Travel_Rarely,No,58.06381349035378,Medium,3.25,High
+1263,Research & Development,Research Director,18265,48,No,1,Travel_Rarely,No,22.919144047106133,Low,3.5,High
+1264,Research & Development,Research Director,16124,29,No,7,Travel_Rarely,No,17.374096414380773,Low,3.0,Medium
+1265,Research & Development,Research Scientist,2585,34,No,1,Travel_Rarely,No,47.19795107472833,Medium,3.0,Medium
+1267,Sales,Manager,18213,44,No,22,Travel_Rarely,No,18.260328402508502,Low,2.5,Medium
+1268,Sales,Sales Executive,8380,33,Yes,9,Travel_Rarely,No,53.932572167169326,Medium,3.5,High
+1269,Research & Development,Research Scientist,2994,19,Yes,1,Travel_Rarely,No,74.84132797165974,High,3.25,High
+1270,Research & Development,Research Scientist,1223,23,No,1,Travel_Rarely,No,47.172818229690265,Medium,3.25,High
+1273,Sales,Sales Representative,1118,25,Yes,1,Travel_Frequently,Yes,85.94741251376323,High,2.75,Medium
+1275,Research & Development,Research Scientist,2875,26,Yes,8,Travel_Rarely,No,64.81617119057879,Medium,3.0,Medium
+1277,Sales,Manager,18824,45,Yes,24,Travel_Rarely,Yes,52.910503135621624,Medium,1.75,Low
+1278,Research & Development,Healthcare Representative,13577,55,Yes,33,Non-Travel,No,47.54535880128298,Medium,2.75,Medium
+1279,Research & Development,Laboratory Technician,2625,21,No,2,Travel_Frequently,Yes,58.23620087127197,Medium,1.75,Low
+1280,Sales,Manager,18789,46,No,11,Travel_Rarely,No,15.683852745464122,Low,2.75,Medium
+1281,Sales,Sales Executive,4538,34,Yes,3,Travel_Rarely,No,72.26322466369861,High,2.5,Medium
+1282,Sales,Manager,19847,51,Yes,29,Travel_Frequently,No,49.291014409497826,Medium,2.75,Medium
+1283,Research & Development,Manufacturing Director,10512,59,No,9,Travel_Rarely,No,22.944013595672363,Low,3.25,High
+1285,Research & Development,Laboratory Technician,4444,34,No,11,Travel_Frequently,No,37.750610369093785,Medium,3.0,Medium
+1286,Research & Development,Laboratory Technician,2154,28,Yes,4,Travel_Frequently,No,73.76535497151612,High,3.0,Medium
+1288,Research & Development,Manager,19190,44,No,25,Travel_Rarely,No,16.97412513763225,Low,2.5,Medium
+1289,Human Resources,Human Resources,4490,34,No,10,Travel_Frequently,No,39.50823399875533,Medium,2.75,Medium
+1291,Research & Development,Research Scientist,3506,35,Yes,3,Travel_Rarely,No,69.98547082196372,High,3.0,Medium
+1292,Research & Development,Research Scientist,2372,42,Yes,1,Travel_Rarely,No,79.29654363540621,High,2.75,Medium
+1293,Sales,Sales Executive,10231,43,No,21,Travel_Rarely,No,21.495763320407868,Low,3.5,High
+1294,Research & Development,Manufacturing Director,5410,36,Yes,16,Travel_Rarely,No,63.29707022834985,Medium,2.75,Medium
+1295,Research & Development,Healthcare Representative,7978,44,No,10,Travel_Rarely,Yes,29.91634353008761,Low,2.75,Medium
+1296,Research & Development,Laboratory Technician,3867,28,Yes,2,Travel_Frequently,No,75.69203887213366,High,3.25,High
+1297,Research & Development,Laboratory Technician,2838,51,No,7,Travel_Frequently,No,45.319426492412276,Medium,2.25,Low
+1298,Research & Development,Manufacturing Director,4695,30,Yes,8,Non-Travel,No,57.42017329695055,Medium,3.0,Medium
+1299,Research & Development,Laboratory Technician,3339,29,Yes,7,Travel_Rarely,Yes,66.02350519412131,High,2.75,Medium
+1301,Research & Development,Research Scientist,2080,28,No,3,Travel_Rarely,No,45.49913830245584,Medium,2.5,Medium
+1303,Research & Development,Research Scientist,2096,25,No,2,Travel_Rarely,No,46.65989276652785,Medium,2.75,Medium
+1304,Sales,Sales Executive,6209,32,No,10,Travel_Rarely,No,24.972473550672603,Low,3.75,High
+1306,Research & Development,Manager,18061,45,No,0,Travel_Frequently,No,38.46043372109723,Medium,2.5,Medium
+1307,Research & Development,Manager,17123,39,Yes,19,Travel_Rarely,No,49.695294173967156,Medium,2.5,Medium
+1308,Research & Development,Research Scientist,2372,58,No,2,Travel_Rarely,No,48.11472545358802,Medium,2.5,Medium
+1309,Research & Development,Laboratory Technician,4883,32,No,10,Travel_Rarely,Yes,30.354492795251087,Low,3.25,High
+1310,Research & Development,Research Scientist,3904,39,No,5,Travel_Rarely,Yes,37.097874479391066,Medium,2.5,Medium
+1311,Research & Development,Laboratory Technician,4627,30,No,9,Travel_Rarely,No,36.14605773373546,Medium,2.5,Medium
+1312,Research & Development,Healthcare Representative,7094,36,No,7,Travel_Rarely,No,27.443750299200538,Low,3.25,High
+1314,Human Resources,Human Resources,3423,46,No,7,Travel_Rarely,No,34.094738857772036,Low,3.0,Medium
+1315,Research & Development,Laboratory Technician,6674,28,No,9,Non-Travel,No,26.63303652640146,Low,2.75,Medium
+1317,Research & Development,Research Director,16880,50,Yes,3,Travel_Rarely,No,54.19701756905548,Medium,2.75,Medium
+1318,Sales,Sales Executive,9094,40,Yes,5,Travel_Rarely,Yes,58.447149217291404,Medium,2.75,Medium
+1319,Sales,Sales Executive,8446,52,Yes,8,Travel_Rarely,Yes,62.93659342237542,Medium,2.25,Low
+1321,Research & Development,Manager,11916,30,Yes,9,Travel_Rarely,No,58.36839963617215,Medium,2.25,Low
+1322,Research & Development,Manufacturing Director,4534,39,No,8,Travel_Rarely,No,36.26849059313514,Medium,2.5,Medium
+1324,Sales,Sales Executive,9852,31,Yes,10,Non-Travel,No,50.63107377088419,Medium,3.0,Medium
+1329,Sales,Sales Executive,6151,41,No,19,Non-Travel,No,30.957920436593422,Low,2.25,Low
+1331,Sales,Sales Representative,2302,31,Yes,3,Travel_Frequently,Yes,74.7523337641821,High,3.25,High
+1333,Research & Development,Laboratory Technician,2362,44,No,3,Travel_Rarely,Yes,46.946072095361195,Medium,2.25,Low
+1334,Research & Development,Manager,17861,42,Yes,20,Non-Travel,No,41.90554837474269,Medium,2.75,Medium
+1336,Research & Development,Manager,19187,55,No,19,Travel_Rarely,No,15.159892766527838,Low,2.75,Medium
+1338,Human Resources,Manager,19717,56,No,7,Travel_Rarely,No,12.643975298003735,Low,3.0,Medium
+1340,Research & Development,Research Scientist,3544,40,No,4,Non-Travel,No,31.935444492316535,Low,3.0,Medium
+1344,Research & Development,Healthcare Representative,8500,34,No,9,Travel_Rarely,No,25.592776102254778,Low,3.25,High
+1346,Research & Development,Research Scientist,4661,40,No,9,Travel_Rarely,No,30.646751878979366,Low,3.25,High
+1349,Sales,Sales Executive,4103,41,No,9,Travel_Frequently,No,41.83589448992293,Medium,2.5,Medium
+1350,Research & Development,Research Scientist,4249,35,Yes,9,Travel_Frequently,No,68.00732442912538,High,3.0,Medium
+1352,Human Resources,Manager,14026,51,Yes,33,Travel_Rarely,No,51.95425822203074,Medium,2.75,Medium
+1355,Sales,Sales Executive,6893,38,No,7,Travel_Rarely,No,34.98109052611423,Low,2.25,Low
+1356,Sales,Sales Executive,6125,34,No,10,Travel_Rarely,No,32.35578534156733,Low,2.75,Medium
+1358,Research & Development,Laboratory Technician,3669,25,No,3,Travel_Rarely,No,37.952702379242666,Medium,3.25,High
+1360,Research & Development,Manufacturing Director,10008,58,Yes,10,Travel_Rarely,Yes,62.69842979558619,Medium,2.0,Low
+1361,Research & Development,Laboratory Technician,2387,40,No,4,Travel_Rarely,No,42.09497821820097,Medium,2.5,Medium
+1362,Sales,Sales Executive,4639,36,No,15,Travel_Frequently,No,44.76662358178945,Medium,2.0,Low
+1363,Research & Development,Manufacturing Director,7898,48,No,10,Travel_Rarely,No,24.567116664273065,Low,3.5,High
+1364,Sales,Sales Representative,2534,27,No,1,Travel_Rarely,No,43.62872803868064,Medium,3.5,High
+1367,Research & Development,Manufacturing Director,13142,51,No,5,Travel_Rarely,No,24.93621044568912,Low,2.5,Medium
+1368,Research & Development,Laboratory Technician,1611,18,No,0,Non-Travel,No,41.02565943798172,Medium,3.75,High
+1369,Research & Development,Laboratory Technician,5363,35,No,9,Travel_Rarely,No,29.72258126286562,Low,3.25,High
+1371,Sales,Sales Executive,5071,27,No,6,Travel_Frequently,No,36.92517592991527,Medium,3.0,Medium
+1372,Sales,Sales Executive,13695,55,Yes,19,Travel_Rarely,Yes,54.2081957010867,Medium,2.5,Medium
+1373,Research & Development,Manufacturing Director,13402,56,Yes,19,Travel_Rarely,No,50.95756139595002,Medium,3.0,Medium
+1374,Research & Development,Research Scientist,2029,34,No,5,Non-Travel,No,36.38446072095361,Medium,2.25,Low
+1375,Research & Development,Healthcare Representative,6377,40,No,12,Travel_Rarely,No,30.205849968883147,Low,3.0,Medium
+1377,Research & Development,Laboratory Technician,5429,34,No,8,Travel_Rarely,No,33.27205706352626,Low,2.75,Medium
+1379,Sales,Sales Representative,2785,31,No,1,Travel_Frequently,Yes,50.116472784719235,Medium,3.25,High
+1380,Sales,Sales Executive,4614,35,Yes,4,Travel_Frequently,Yes,70.52680836804059,High,3.0,Medium
+1382,Research & Development,Research Scientist,2610,38,No,4,Travel_Frequently,No,39.52867537938628,Medium,3.5,High
+1383,Research & Development,Healthcare Representative,6687,34,No,14,Travel_Rarely,No,26.161376801187224,Low,3.5,High
+1387,Sales,Sales Executive,4724,28,No,5,Travel_Rarely,No,37.83654076308105,Medium,2.25,Low
+1389,Research & Development,Manufacturing Director,6179,31,Yes,10,Travel_Rarely,Yes,60.46651347599216,Medium,3.0,Medium
+1390,Sales,Sales Executive,6120,39,Yes,5,Travel_Rarely,No,62.362367753363024,Medium,2.75,Medium
+1391,Sales,Sales Executive,10596,51,No,4,Travel_Frequently,No,36.28797453205036,Medium,2.5,Medium
+1392,Research & Development,Research Scientist,5467,41,Yes,6,Travel_Frequently,No,64.58566709751543,Medium,3.25,High
+1394,Research & Development,Research Scientist,2996,37,Yes,6,Travel_Rarely,No,64.65687682512328,Medium,3.0,Medium
+1395,Sales,Sales Executive,9998,33,No,5,Travel_Frequently,No,28.620685528268464,Low,3.25,High
+1396,Sales,Sales Executive,4078,32,Yes,3,Travel_Rarely,No,72.86880654890136,High,2.5,Medium
+1397,Research & Development,Healthcare Representative,10920,39,No,6,Non-Travel,No,19.22507061132654,Low,3.0,Medium
+1399,Sales,Sales Executive,6232,25,No,3,Travel_Rarely,No,40.03310354732156,Medium,2.5,Medium
+1401,Research & Development,Manufacturing Director,13247,52,Yes,5,Travel_Frequently,No,54.343434343434346,Medium,3.25,High
+1402,Research & Development,Research Scientist,4081,43,Yes,20,Travel_Rarely,No,72.3194025563694,High,1.75,Low
+1403,Sales,Sales Executive,5769,27,Yes,6,Travel_Rarely,No,59.188089425056255,Medium,3.25,High
+1405,Research & Development,Research Scientist,2394,27,Yes,8,Travel_Rarely,Yes,63.63121738714156,Medium,3.25,High
+1407,Research & Development,Research Scientist,3904,26,No,4,Travel_Rarely,No,40.097874479391066,Medium,2.5,Medium
+1408,Human Resources,Manager,16799,42,No,20,Travel_Rarely,No,20.121834458327353,Low,2.5,Medium
+1409,Research & Development,Laboratory Technician,2950,52,No,5,Travel_Rarely,No,41.99016228637082,Medium,2.0,Low
+1411,Research & Development,Laboratory Technician,3629,37,No,3,Travel_Rarely,No,43.459907128153574,Medium,2.5,Medium
+1412,Research & Development,Manufacturing Director,9362,35,No,2,Travel_Frequently,No,38.45796830867921,Medium,3.25,High
+1415,Research & Development,Laboratory Technician,3229,25,No,3,Travel_Rarely,No,43.98650007180813,Medium,2.5,Medium
+1417,Research & Development,Laboratory Technician,3578,26,No,7,Travel_Rarely,No,35.70886591028771,Medium,2.75,Medium
+1419,Human Resources,Human Resources,7988,29,No,10,Travel_Rarely,No,37.175905979223515,Medium,1.75,Low
+1420,Research & Development,Laboratory Technician,4284,49,No,4,Travel_Frequently,Yes,50.0521566374647,Medium,1.75,Low
+1421,Research & Development,Healthcare Representative,7553,29,Yes,8,Travel_Frequently,Yes,61.839484896356936,Medium,3.25,High
+1422,Research & Development,Research Director,17328,54,No,20,Travel_Rarely,No,13.970869835798744,Low,3.25,High
+1423,Research & Development,Research Director,19701,58,Yes,9,Travel_Rarely,No,44.48322083393174,Medium,2.75,Medium
+1424,Research & Development,Research Director,14732,55,No,7,Travel_Rarely,No,15.570276221934993,Low,3.5,High
+1425,Sales,Sales Executive,9278,36,Yes,5,Travel_Rarely,No,61.84128009957395,Medium,2.25,Low
+1427,Sales,Sales Representative,1359,31,No,1,Travel_Frequently,Yes,59.26650390157499,Medium,2.25,Low
+1428,Sales,Sales Executive,4779,30,No,3,Travel_Rarely,No,40.127770596964915,Medium,2.75,Medium
+1430,Research & Development,Research Director,16422,31,No,3,Travel_Rarely,No,26.618148307721768,Low,2.5,Medium
+1431,Research & Development,Research Scientist,2996,34,No,4,Travel_Frequently,No,44.47505864330509,Medium,2.75,Medium
+1433,Research & Development,Research Scientist,1261,31,No,1,Travel_Rarely,Yes,54.39551917277037,Medium,2.25,Low
+1434,Research & Development,Laboratory Technician,2099,27,No,5,Travel_Rarely,No,39.47412513763225,Medium,2.5,Medium
+1435,Research & Development,Laboratory Technician,5810,36,No,10,Travel_Rarely,No,36.40684092105893,Medium,2.25,Low
+1436,Sales,Sales Executive,5647,36,No,3,Travel_Rarely,No,44.43960936377997,Medium,2.0,Low
+1438,Research & Development,Research Scientist,3420,47,No,6,Travel_Rarely,No,37.73505194121308,Medium,2.5,Medium
+1439,Sales,Sales Representative,4400,25,No,3,Travel_Rarely,Yes,47.89944468380487,Medium,1.75,Low
+1440,Research & Development,Laboratory Technician,3500,37,No,6,Non-Travel,No,30.811551534300353,Low,2.75,Medium
+1441,Research & Development,Research Scientist,2066,56,No,3,Travel_Rarely,No,47.33575087366557,Medium,2.25,Low
+1443,Research & Development,Research Director,17169,47,No,20,Travel_Rarely,No,17.81655416726507,Low,2.75,Medium
+1445,Sales,Sales Executive,4162,24,Yes,5,Travel_Rarely,No,61.30367657618844,Medium,3.25,High
+1446,Sales,Sales Executive,9204,32,No,4,Travel_Rarely,No,27.66597252142276,Low,3.25,High
+1447,Research & Development,Laboratory Technician,3294,34,No,5,Travel_Rarely,No,37.900928718464264,Medium,2.5,Medium
+1448,Research & Development,Research Scientist,2127,41,Yes,4,Travel_Rarely,No,70.61908181339462,High,2.75,Medium
+1449,Research & Development,Laboratory Technician,3975,40,No,8,Non-Travel,No,26.54985877734693,Low,3.25,High
+1453,Sales,Sales Executive,10793,31,No,13,Travel_Rarely,No,26.21044568911868,Low,2.75,Medium
+1457,Sales,Sales Executive,10096,46,No,7,Travel_Rarely,Yes,25.30985207525492,Low,3.0,Medium
+1458,Research & Development,Laboratory Technician,3646,39,Yes,1,Non-Travel,Yes,78.07389056441188,High,2.0,Low
+1459,Research & Development,Manufacturing Director,7446,31,No,10,Travel_Frequently,Yes,33.79853032696635,Low,3.0,Medium
+1460,Research & Development,Healthcare Representative,10851,45,Yes,7,Travel_Rarely,No,63.40681698501604,Medium,1.75,Low
+1461,Human Resources,Human Resources,2109,31,No,3,Travel_Rarely,No,40.00641485949543,Medium,3.25,High
+1464,Research & Development,Laboratory Technician,3722,31,Yes,2,Travel_Frequently,Yes,81.33747426875388,High,2.5,Medium
+1465,Research & Development,Manufacturing Director,9380,45,Yes,3,Travel_Rarely,No,60.43427162621475,Medium,3.25,High
+1466,Sales,Sales Executive,5486,48,No,2,Travel_Rarely,No,44.01519938723731,Medium,2.5,Medium
+1467,Human Resources,Human Resources,2742,34,No,2,Travel_Rarely,Yes,47.627626980707554,Medium,2.5,Medium
+1468,Research & Development,Research Director,13757,40,No,9,Non-Travel,No,17.308391976638422,Low,2.75,Medium
+1469,Sales,Sales Executive,8463,28,No,5,Travel_Rarely,No,29.277849585906456,Low,2.75,Medium
+1471,Research & Development,Laboratory Technician,3162,44,No,5,Non-Travel,No,31.25652257168845,Low,2.75,Medium
+1472,Research & Development,Research Director,16598,53,No,9,Travel_Rarely,No,16.750083776150127,Low,3.0,Medium
+1473,Research & Development,Healthcare Representative,6651,49,No,3,Travel_Rarely,No,41.29967925702523,Medium,2.25,Low
+1474,Research & Development,Research Scientist,2345,40,No,3,Travel_Rarely,No,39.69572502273924,Medium,3.25,High
+1475,Research & Development,Research Scientist,3420,44,No,5,Travel_Rarely,No,35.916870123031266,Medium,2.75,Medium
+1477,Sales,Sales Executive,4373,33,No,4,Travel_Frequently,No,42.66226243477428,Medium,2.75,Medium
+1478,Sales,Sales Executive,4759,34,No,13,Travel_Rarely,No,37.790463880511275,Medium,2.25,Low
+1479,Sales,Sales Executive,5301,30,No,2,Travel_Rarely,No,40.6223849873139,Medium,3.0,Medium
+1480,Research & Development,Laboratory Technician,3673,42,No,12,Travel_Frequently,No,40.58380008616975,Medium,2.75,Medium
+1481,Sales,Sales Executive,4768,44,No,1,Travel_Frequently,No,54.77861553927905,Medium,2.25,Low
+1482,Research & Development,Research Scientist,1274,30,No,1,Non-Travel,No,45.742041265737946,Medium,2.75,Medium
+1483,Research & Development,Research Scientist,4900,57,No,12,Travel_Rarely,No,33.968476231509406,Low,2.75,Medium
+1484,Research & Development,Healthcare Representative,10466,49,No,8,Travel_Rarely,No,26.64093542055627,Low,2.75,Medium
+1485,Research & Development,Research Director,17007,34,No,14,Travel_Frequently,No,28.484369763990614,Low,2.0,Low
+1486,Sales,Sales Representative,2909,28,No,3,Travel_Frequently,Yes,47.58959260854996,Medium,2.75,Medium
+1487,Sales,Sales Executive,5765,29,No,5,Travel_Frequently,Yes,45.10244626358371,Medium,1.75,Low
+1489,Sales,Sales Executive,4599,34,Yes,15,Travel_Rarely,Yes,68.0011010579731,High,2.25,Low
+1492,Sales,Sales Representative,2404,35,No,1,Travel_Rarely,No,45.618052563550194,Medium,3.25,High
+1494,Research & Development,Laboratory Technician,3172,24,Yes,0,Travel_Frequently,Yes,91.69790320264255,High,2.0,Low
+1495,Sales,Sales Representative,2033,24,No,1,Non-Travel,No,42.92464933697161,Medium,3.0,Medium
+1496,Research & Development,Manufacturing Director,10209,44,Yes,2,Travel_Frequently,No,72.79745320503615,High,2.5,Medium
+1497,Sales,Sales Executive,8620,29,No,10,Travel_Rarely,No,29.07116185552205,Low,2.75,Medium
+1499,Human Resources,Human Resources,2064,30,No,5,Travel_Rarely,No,34.06565656565657,Low,3.25,High
+1501,Research & Development,Healthcare Representative,4035,55,Yes,3,Travel_Rarely,No,67.47086983579875,High,3.25,High
+1502,Research & Development,Laboratory Technician,3838,33,No,5,Travel_Rarely,No,40.8211259514577,Medium,2.0,Low
+1503,Sales,Sales Executive,4591,47,Yes,5,Travel_Rarely,No,64.37526928048256,Medium,2.75,Medium
+1504,Research & Development,Laboratory Technician,2561,28,No,0,Travel_Frequently,Yes,62.50227392407487,Medium,2.0,Low
+1506,Research & Development,Research Scientist,1563,28,No,1,Travel_Rarely,No,57.63430513667481,Medium,1.75,Low
+1507,Sales,Sales Executive,4898,28,No,4,Travel_Frequently,No,43.78929101440951,Medium,2.5,Medium
+1509,Research & Development,Laboratory Technician,4789,49,No,3,Travel_Rarely,No,43.75096940973718,Medium,2.25,Low
+1513,Research & Development,Laboratory Technician,3180,29,No,3,Travel_Frequently,No,45.414644071042176,Medium,3.0,Medium
+1514,Research & Development,Manufacturing Director,6549,28,No,8,Travel_Rarely,No,37.252142275838956,Medium,2.0,Low
+1515,Research & Development,Healthcare Representative,6388,33,Yes,0,Travel_Rarely,No,73.37318684475083,High,3.25,High
+1516,Research & Development,Manager,11244,32,No,5,Travel_Rarely,No,20.16216669060271,Low,3.5,High
+1520,Research & Development,Manager,16032,54,No,14,Travel_Frequently,No,22.495212791421324,Low,3.0,Medium
+1522,Research & Development,Research Scientist,2362,29,No,9,Travel_Rarely,Yes,48.21879936808847,Medium,1.25,Disengaged
+1523,Research & Development,Research Director,16328,44,No,20,Travel_Rarely,No,17.10553401311695,Low,3.0,Medium
+1525,Research & Development,Manufacturing Director,8376,39,No,2,Travel_Rarely,No,40.210565369333146,Medium,2.5,Medium
+1527,Sales,Manager,16606,46,No,13,Travel_Rarely,No,16.739551917277037,Low,3.0,Medium
+1529,Research & Development,Healthcare Representative,8606,35,No,11,Travel_Rarely,No,32.7259562449136,Low,2.25,Low
+1533,Research & Development,Laboratory Technician,2272,23,No,4,Travel_Rarely,No,42.24637368950165,Medium,2.5,Medium
+1534,Research & Development,Laboratory Technician,2018,40,No,5,Travel_Rarely,Yes,41.39894202690411,Medium,2.25,Low
+1535,Sales,Sales Executive,7083,34,Yes,10,Travel_Rarely,No,59.27641342333286,Medium,3.0,Medium
+1537,Research & Development,Research Scientist,4084,31,No,7,Travel_Frequently,Yes,40.042725836564706,Medium,2.75,Medium
+1539,Research & Development,Research Director,14411,50,Yes,32,Travel_Frequently,No,56.447412513763226,Medium,2.75,Medium
+1541,Sales,Sales Representative,2308,34,Yes,11,Travel_Rarely,No,67.38079850639093,High,2.75,Medium
+1542,Research & Development,Laboratory Technician,4841,42,No,1,Travel_Rarely,No,47.86433050888028,Medium,2.5,Medium
+1543,Research & Development,Research Scientist,4285,37,No,10,Travel_Rarely,No,34.77811288237829,Low,2.75,Medium
+1544,Research & Development,Healthcare Representative,9715,29,No,7,Travel_Rarely,No,33.084159126813155,Low,2.0,Low
+1545,Research & Development,Manufacturing Director,4320,33,No,5,Travel_Rarely,No,34.73203599980852,Low,2.75,Medium
+1546,Research & Development,Research Scientist,2132,45,No,5,Travel_Rarely,No,32.15795394705347,Low,3.5,High
+1547,Research & Development,Healthcare Representative,10124,42,Yes,20,Travel_Frequently,No,60.2729905691991,Medium,3.0,Medium
+1548,Sales,Sales Executive,5473,40,No,8,Travel_Rarely,No,36.85049547608789,Medium,2.25,Low
+1549,Research & Development,Laboratory Technician,5207,33,Yes,15,Travel_Rarely,No,63.56431614725454,Medium,2.75,Medium
+1550,Human Resources,Manager,16437,40,Yes,21,Travel_Rarely,No,45.14385561778927,Medium,3.25,High
+1551,Research & Development,Laboratory Technician,2296,24,No,1,Travel_Rarely,No,53.032959931064205,Medium,2.25,Low
+1552,Research & Development,Healthcare Representative,4069,40,Yes,2,Non-Travel,No,63.60792761740629,Medium,3.5,High
+1553,Research & Development,Healthcare Representative,7441,45,No,10,Travel_Rarely,No,34.25965819330748,Low,2.25,Low
+1554,Sales,Sales Representative,2430,35,No,5,Travel_Rarely,No,39.038369476758106,Medium,2.5,Medium
+1555,Research & Development,Research Scientist,5878,32,No,7,Travel_Rarely,No,32.68095648427402,Low,2.75,Medium
+1556,Sales,Sales Representative,2644,36,Yes,3,Travel_Rarely,No,71.12027861553929,High,3.0,Medium
+1557,Sales,Sales Executive,6439,48,No,8,Travel_Rarely,No,30.124228062616687,Low,3.0,Medium
+1558,Research & Development,Research Scientist,2451,29,No,1,Travel_Rarely,No,47.3743597108526,Medium,3.0,Medium
+1560,Sales,Sales Executive,6392,33,No,2,Travel_Rarely,No,50.09519364258701,Medium,1.5,Disengaged
+1562,Sales,Sales Executive,9714,30,No,10,Travel_Rarely,Yes,33.08547560917229,Low,2.0,Low
+1563,Human Resources,Human Resources,6077,38,No,6,Travel_Frequently,No,35.60079467662406,Medium,3.0,Medium
+1564,Research & Development,Laboratory Technician,2450,35,No,3,Travel_Rarely,No,45.01203982957538,Medium,2.5,Medium
+1568,Sales,Sales Executive,9250,30,No,4,Travel_Rarely,No,31.24177796926612,Low,2.75,Medium
+1569,Research & Development,Laboratory Technician,2074,35,Yes,1,Travel_Rarely,Yes,85.14340083297431,High,2.0,Low
+1572,Research & Development,Manufacturing Director,10169,53,No,33,Travel_Rarely,Yes,25.213748863037967,Low,3.0,Medium
+1573,Research & Development,Manufacturing Director,4855,38,No,5,Travel_Rarely,Yes,34.027717937670545,Low,2.75,Medium
+1574,Research & Development,Research Scientist,4087,32,No,6,Non-Travel,No,31.856958207669113,Low,2.5,Medium
+1576,Research & Development,Research Scientist,2367,48,No,8,Travel_Rarely,No,40.93948968356552,Medium,2.25,Low
+1577,Research & Development,Research Scientist,2972,34,No,1,Travel_Rarely,No,52.143017856288,Medium,2.25,Low
+1578,Sales,Manager,19586,55,No,36,Travel_Rarely,No,12.816434487050604,Low,3.0,Medium
+1580,Research & Development,Research Scientist,5484,34,No,2,Travel_Rarely,No,42.199650533773756,Medium,2.75,Medium
+1581,Research & Development,Research Scientist,2061,26,No,1,Travel_Rarely,No,49.70596964909761,Medium,2.75,Medium
+1582,Sales,Sales Executive,9924,38,No,9,Travel_Rarely,No,27.354468859208197,Low,2.75,Medium
+1583,Sales,Sales Executive,4198,38,No,3,Travel_Rarely,No,40.892646847623155,Medium,2.75,Medium
+1585,Sales,Sales Executive,6815,36,No,1,Travel_Rarely,No,43.447412513763226,Medium,2.75,Medium
+1586,Research & Development,Laboratory Technician,4723,29,Yes,10,Travel_Rarely,No,67.83785724544019,High,2.25,Low
+1587,Research & Development,Healthcare Representative,6142,35,Yes,5,Travel_Rarely,No,64.15158695964384,Medium,2.5,Medium
+1588,Sales,Sales Executive,8237,39,No,7,Travel_Rarely,No,24.120829144525825,Low,3.5,High
+1590,Research & Development,Healthcare Representative,8853,29,No,6,Travel_Frequently,No,31.946239647661457,Low,3.0,Medium
+1591,Sales,Manager,19331,50,Yes,1,Travel_Rarely,No,55.152137488630395,Medium,3.0,Medium
+1592,Research & Development,Research Scientist,2073,23,No,2,Travel_Rarely,No,41.23562640624252,Medium,3.5,High
+1594,Research & Development,Laboratory Technician,5562,36,Yes,3,Travel_Frequently,No,77.73332854612475,High,2.25,Low
+1595,Research & Development,Manager,19613,42,No,1,Travel_Rarely,No,22.9627076451721,Low,3.25,High
+1596,Research & Development,Laboratory Technician,3407,35,No,10,Travel_Rarely,No,35.93398439370004,Medium,2.75,Medium
+1597,Research & Development,Healthcare Representative,5063,34,No,8,Travel_Frequently,No,38.75388960697018,Medium,2.75,Medium
+1598,Sales,Sales Executive,4639,40,No,5,Travel_Rarely,No,34.31207812724401,Low,2.75,Medium
+1599,Research & Development,Laboratory Technician,4876,43,No,6,Travel_Rarely,No,30.36370817176504,Low,3.25,High
+1601,Research & Development,Laboratory Technician,2690,35,No,1,Travel_Rarely,No,48.87790224520083,Medium,2.75,Medium
+1602,Sales,Manager,17567,46,No,26,Travel_Rarely,No,19.110776006510605,Low,2.5,Medium
+1604,Research & Development,Laboratory Technician,2408,28,Yes,1,Travel_Rarely,Yes,79.2491502704773,High,2.75,Medium
+1605,Research & Development,Research Scientist,2814,22,Yes,4,Non-Travel,No,68.35102206903156,High,2.25,Low
+1606,Research & Development,Healthcare Representative,11245,50,Yes,30,Travel_Frequently,No,60.61539566278903,Medium,2.75,Medium
+1607,Research & Development,Research Scientist,3312,32,No,3,Travel_Rarely,No,38.42268658145435,Medium,3.25,High
+1608,Research & Development,Research Director,19049,44,Yes,22,Travel_Rarely,No,45.34156733208866,Medium,2.75,Medium
+1609,Research & Development,Research Scientist,2141,30,No,6,Travel_Rarely,No,43.055196514912154,Medium,2.0,Low
+1611,Research & Development,Laboratory Technician,5769,45,Yes,10,Travel_Rarely,No,68.27899851596536,High,2.0,Low
+1612,Sales,Sales Executive,4385,45,No,10,Non-Travel,No,36.919191919191924,Medium,1.75,Low
+1613,Sales,Sales Executive,5332,31,No,5,Travel_Frequently,No,38.399755852362496,Medium,2.75,Medium
+1614,Research & Development,Manufacturing Director,4663,36,Yes,3,Travel_Rarely,No,68.46230073244293,High,3.0,Medium
+1615,Research & Development,Manufacturing Director,4724,34,No,9,Travel_Frequently,No,33.74563167217195,Low,3.5,High
+1617,Research & Development,Laboratory Technician,3211,49,No,9,Travel_Rarely,No,39.828378572454405,Medium,2.25,Low
+1618,Research & Development,Manufacturing Director,5377,39,No,7,Travel_Rarely,No,36.97687778256499,Medium,2.25,Low
+1619,Research & Development,Laboratory Technician,4066,27,No,7,Travel_Rarely,No,36.88460433721097,Medium,2.5,Medium
+1621,Research & Development,Research Scientist,5208,35,No,16,Travel_Rarely,No,35.38118148307722,Medium,2.5,Medium
+1622,Research & Development,Manufacturing Director,4877,28,No,5,Travel_Rarely,No,43.08966441667864,Medium,1.5,Disengaged
+1623,Research & Development,Research Scientist,3117,21,No,2,Travel_Rarely,No,41.679400641485955,Medium,3.25,High
+1624,Sales,Sales Representative,1569,18,Yes,0,Travel_Frequently,Yes,84.71731533342907,High,3.25,High
+1625,Human Resources,Manager,19658,47,No,5,Travel_Rarely,No,10.903465939010964,Low,3.25,High
+1627,Research & Development,Laboratory Technician,3069,39,No,10,Travel_Rarely,No,36.37895543108813,Medium,2.75,Medium
+1628,Research & Development,Manufacturing Director,10435,40,No,18,Travel_Rarely,No,30.31811001005314,Low,2.25,Low
+1630,Research & Development,Healthcare Representative,4148,35,No,14,Non-Travel,No,28.140289147398157,Low,3.0,Medium
+1631,Research & Development,Manufacturing Director,5768,37,No,4,Travel_Rarely,No,35.825769543779025,Medium,2.75,Medium
+1633,Research & Development,Manufacturing Director,5042,39,No,9,Travel_Frequently,No,44.236081191057494,Medium,2.0,Low
+1635,Research & Development,Manufacturing Director,5770,45,No,10,Travel_Rarely,No,29.186772942697115,Low,3.25,High
+1638,Research & Development,Manufacturing Director,7756,38,Yes,5,Travel_Rarely,No,56.57223897745225,Medium,3.25,High
+1639,Sales,Sales Executive,10306,35,No,13,Travel_Rarely,Yes,28.669754416199915,Low,2.5,Medium
+1640,Research & Development,Research Scientist,3936,37,No,8,Travel_Rarely,No,40.69211068026234,Medium,2.0,Low
+1641,Research & Development,Manufacturing Director,7945,40,Yes,4,Travel_Rarely,No,61.1416056297573,Medium,3.0,Medium
+1642,Human Resources,Human Resources,5743,44,Yes,10,Travel_Frequently,No,67.85868160275743,High,2.75,Medium
+1644,Research & Development,Manager,15202,48,No,2,Travel_Frequently,No,32.58789314950453,Low,3.0,Medium
+1645,Sales,Sales Executive,5440,35,Yes,2,Travel_Rarely,Yes,77.71212121212122,High,2.0,Low
+1646,Research & Development,Research Scientist,3760,24,Yes,6,Travel_Frequently,No,70.46926612092489,High,2.75,Medium
+1647,Research & Development,Research Scientist,3517,27,No,3,Travel_Rarely,No,39.97098951601321,Medium,3.0,Medium
+1648,Research & Development,Research Scientist,2580,27,No,4,Travel_Frequently,No,41.38635166834219,Medium,3.25,High
+1649,Research & Development,Laboratory Technician,2166,40,Yes,4,Travel_Rarely,Yes,79.6586480922974,High,1.5,Disengaged
+1650,Sales,Sales Executive,5869,29,No,5,Travel_Rarely,No,32.69280482550625,Low,2.75,Medium
+1651,Research & Development,Healthcare Representative,8008,36,No,3,Travel_Rarely,No,39.513212695677154,Medium,2.25,Low
+1653,Research & Development,Manufacturing Director,5206,25,No,7,Travel_Frequently,No,33.11108717506822,Low,3.5,High
+1654,Research & Development,Manufacturing Director,5295,39,No,5,Travel_Rarely,No,31.630283881468717,Low,3.0,Medium
+1655,Research & Development,Research Director,16413,49,No,4,Travel_Rarely,No,25.44817846713582,Low,2.25,Low
+1656,Research & Development,Research Director,13269,50,No,14,Travel_Rarely,No,24.769017186078802,Low,2.5,Medium
+1657,Sales,Sales Representative,2783,20,No,2,Travel_Rarely,No,43.93728756761933,Medium,3.0,Medium
+1658,Research & Development,Research Scientist,5433,34,No,11,Travel_Rarely,No,31.448609315907895,Low,3.0,Medium
+1659,Research & Development,Laboratory Technician,2013,36,No,4,Travel_Rarely,No,44.4055244386998,Medium,2.25,Low
+1661,Research & Development,Healthcare Representative,13966,49,Yes,15,Travel_Rarely,No,52.03324716357892,Medium,2.75,Medium
+1662,Research & Development,Manufacturing Director,4374,36,No,3,Non-Travel,No,33.842764134233335,Low,3.0,Medium
+1664,Research & Development,Healthcare Representative,6842,36,No,5,Travel_Rarely,No,29.593685671884725,Low,3.0,Medium
+1665,Research & Development,Manager,17426,54,No,10,Travel_Rarely,No,17.478218200967017,Low,2.75,Medium
+1666,Research & Development,Research Director,17603,43,No,14,Travel_Rarely,No,17.245200823399877,Low,2.75,Medium
+1667,Sales,Sales Executive,4581,35,Yes,11,Travel_Frequently,Yes,62.11570683134664,Medium,3.75,High
+1668,Research & Development,Research Scientist,4735,38,No,13,Travel_Frequently,No,31.912968548039643,Low,3.75,High
+1669,Sales,Sales Executive,4187,29,Yes,10,Travel_Rarely,No,72.17985542630093,High,1.75,Low
+1670,Sales,Sales Executive,5505,33,No,6,Travel_Rarely,No,27.717458949686435,Low,3.5,High
+1671,Research & Development,Research Scientist,5470,32,No,9,Travel_Rarely,No,33.21808128680166,Low,2.75,Medium
+1673,Sales,Sales Executive,5476,31,No,10,Travel_Rarely,No,33.21018239264685,Low,2.75,Medium
+1674,Research & Development,Laboratory Technician,2587,49,Yes,2,Travel_Rarely,No,77.83168174637369,High,2.5,Medium
+1675,Research & Development,Laboratory Technician,2440,38,No,4,Travel_Frequently,No,45.207022834984926,Medium,2.75,Medium
+1676,Sales,Manager,15972,47,No,3,Travel_Rarely,No,25.392383551151326,Low,2.75,Medium
+1677,Research & Development,Manager,15379,49,No,8,Travel_Rarely,No,18.354875771937383,Low,3.0,Medium
+1678,Sales,Sales Executive,7082,41,Yes,2,Travel_Rarely,No,66.45954808751017,High,3.25,High
+1680,Sales,Sales Representative,2728,20,No,2,Travel_Rarely,No,45.82787591555365,Medium,2.75,Medium
+1681,Sales,Sales Executive,5368,33,Yes,6,Non-Travel,No,54.71599885106993,Medium,3.25,High
+1682,Research & Development,Healthcare Representative,5347,36,No,3,Travel_Rarely,No,43.01637225333908,Medium,2.25,Low
+1683,Human Resources,Human Resources,3195,44,Yes,2,Travel_Rarely,No,71.57671501747332,High,3.25,High
+1684,Research & Development,Laboratory Technician,3989,23,Yes,5,Travel_Rarely,Yes,63.34960984250084,Medium,3.0,Medium
+1687,Research & Development,Laboratory Technician,3306,38,No,0,Travel_Rarely,No,49.24876729379099,Medium,3.0,Medium
+1689,Research & Development,Healthcare Representative,7005,53,No,4,Travel_Rarely,No,30.56091722916367,Low,3.25,High
+1691,Sales,Sales Representative,2655,48,Yes,9,Travel_Frequently,Yes,68.28761549140697,High,3.25,High
+1692,Research & Development,Laboratory Technician,1393,32,No,1,Travel_Rarely,Yes,48.7671980468189,Medium,3.0,Medium
+1693,Research & Development,Laboratory Technician,2570,26,No,7,Non-Travel,No,26.581334673751737,Low,3.5,High
+1694,Research & Development,Research Scientist,3537,55,No,4,Travel_Rarely,No,44.21738714155776,Medium,2.0,Low
+1696,Research & Development,Laboratory Technician,3986,34,No,15,Travel_Rarely,No,33.35355928957825,Low,3.0,Medium
+1697,Research & Development,Healthcare Representative,10883,60,No,1,Travel_Rarely,No,36.27378045861459,Medium,3.0,Medium
+1698,Research & Development,Laboratory Technician,2028,33,No,14,Travel_Rarely,No,37.749413566949116,Medium,2.75,Medium
+1700,Sales,Sales Executive,9525,37,No,6,Travel_Frequently,No,34.697927138685436,Low,2.5,Medium
+1701,Research & Development,Research Scientist,2929,34,No,10,Travel_Rarely,No,36.56326296136723,Medium,2.75,Medium
+1702,Sales,Sales Representative,2275,23,Yes,3,Travel_Rarely,Yes,69.7878787878788,High,3.25,High
+1703,Research & Development,Healthcare Representative,7879,44,Yes,8,Travel_Rarely,No,54.592129829096656,Medium,3.5,High
+1704,Research & Development,Research Scientist,4930,35,Yes,5,Travel_Frequently,No,68.92898176073533,High,2.75,Medium
+1706,Sales,Sales Executive,7847,43,Yes,10,Travel_Rarely,No,54.634257264589024,Medium,3.5,High
+1707,Research & Development,Research Scientist,4401,24,No,5,Travel_Rarely,No,30.989037292354826,Low,3.25,High
+1708,Sales,Sales Executive,9241,41,No,10,Travel_Rarely,No,24.61726267413471,Low,3.25,High
+1709,Research & Development,Laboratory Technician,2974,29,No,5,Travel_Rarely,No,32.86765761884246,Low,3.25,High
+1710,Sales,Sales Representative,4502,36,No,13,Travel_Rarely,No,32.674254392263876,Low,3.0,Medium
+1712,Research & Development,Healthcare Representative,10748,45,No,23,Non-Travel,No,23.08786921346163,Low,2.5,Medium
+1714,Human Resources,Human Resources,1555,24,No,1,Travel_Rarely,Yes,50.372109722820625,Medium,2.75,Medium
+1716,Sales,Sales Executive,12936,47,No,23,Travel_Frequently,Yes,33.843769448034855,Low,2.0,Low
+1718,Research & Development,Laboratory Technician,2305,26,No,3,Travel_Rarely,No,41.566566135286514,Medium,3.0,Medium
+1719,Research & Development,Research Director,16704,45,No,21,Travel_Rarely,No,18.42871846426349,Low,2.75,Medium
+1720,Research & Development,Research Scientist,3433,32,No,5,Travel_Frequently,No,44.53611948872612,Medium,2.25,Low
+1721,Research & Development,Laboratory Technician,3477,31,No,5,Travel_Rarely,No,34.023648810378674,Low,3.0,Medium
+1722,Human Resources,Human Resources,6430,41,No,3,Non-Travel,No,36.59062185839437,Medium,2.25,Low
+1724,Research & Development,Manufacturing Director,6516,40,Yes,1,Travel_Rarely,No,77.47740437550866,High,2.25,Low
+1725,Research & Development,Laboratory Technician,3907,24,No,6,Travel_Rarely,No,37.09392503231366,Medium,2.5,Medium
+1727,Research & Development,Healthcare Representative,5562,46,No,10,Travel_Rarely,No,33.09696490976112,Low,2.75,Medium
+1728,Research & Development,Manufacturing Director,6883,35,No,7,Travel_Rarely,No,27.721528076978313,Low,3.25,High
+1729,Research & Development,Research Scientist,2862,30,No,10,Travel_Rarely,No,36.65146727942937,Medium,2.75,Medium
+1731,Sales,Sales Executive,4978,47,No,1,Non-Travel,No,44.5021542438604,Medium,2.25,Low
+1732,Sales,Sales Executive,10368,46,Yes,10,Travel_Rarely,No,54.951768873569826,Medium,3.0,Medium
+1733,Sales,Sales Executive,6134,36,Yes,2,Travel_Rarely,Yes,76.79848245488056,High,2.0,Low
+1734,Sales,Sales Executive,6735,32,No,0,Travel_Rarely,Yes,53.825458375221416,Medium,1.75,Low
+1735,Research & Development,Laboratory Technician,3295,23,No,3,Travel_Rarely,No,45.71779405428695,Medium,2.25,Low
+1736,Research & Development,Manufacturing Director,5238,31,No,5,Travel_Frequently,No,34.88714155775767,Low,3.25,High
+1737,Research & Development,Laboratory Technician,6472,39,Yes,9,Non-Travel,No,51.444420508401556,Medium,3.5,High
+1739,Sales,Sales Executive,9610,32,No,4,Travel_Rarely,No,34.40420795634066,Low,2.25,Low
+1740,Sales,Manager,19833,40,No,21,Travel_Rarely,No,17.945808798889367,Low,2.25,Low
+1744,Human Resources,Human Resources,9756,45,No,5,Travel_Rarely,No,27.57563789554311,Low,2.75,Medium
+1745,Research & Development,Research Scientist,4968,30,No,9,Travel_Frequently,No,40.69713724926996,Medium,2.5,Medium
+1746,Human Resources,Human Resources,2145,24,No,2,Travel_Frequently,No,51.59538513093016,Medium,2.75,Medium
+1747,Human Resources,Human Resources,2180,30,No,4,Travel_Frequently,Yes,45.549308248360376,Medium,2.75,Medium
+1749,Sales,Sales Executive,8346,31,No,5,Travel_Rarely,No,31.250059840107237,Low,2.5,Medium
+1751,Research & Development,Research Scientist,3445,27,No,6,Travel_Rarely,No,34.065776245871035,Low,3.0,Medium
+1752,Sales,Sales Representative,2760,29,No,2,Travel_Rarely,Yes,51.240293934606726,Medium,2.0,Low
+1753,Research & Development,Healthcare Representative,6294,29,Yes,3,Travel_Frequently,No,65.860572550146,High,3.75,High
+1754,Sales,Sales Executive,7140,30,No,7,Travel_Rarely,No,34.655919383407536,Low,2.25,Low
+1755,Research & Development,Research Scientist,2932,34,Yes,5,Travel_Rarely,No,59.286586241562546,Medium,3.75,High
+1756,Sales,Sales Executive,5147,33,No,11,Non-Travel,No,28.643305088802723,Low,2.75,Medium
+1757,Sales,Sales Executive,4507,49,No,5,Travel_Rarely,No,27.21312652592274,Low,3.75,High
+1758,Sales,Sales Executive,8564,33,Yes,0,Travel_Rarely,Yes,81.41761214036096,High,1.75,Low
+1760,Research & Development,Laboratory Technician,2468,38,No,6,Travel_Frequently,No,45.80652496529274,Medium,2.25,Low
+1761,Sales,Sales Executive,8161,31,No,1,Travel_Rarely,Yes,43.49360907654747,Medium,2.5,Medium
+1762,Research & Development,Research Scientist,2109,29,No,1,Travel_Rarely,No,51.46096031404088,Medium,2.5,Medium
+1763,Research & Development,Healthcare Representative,5294,30,No,7,Travel_Rarely,No,29.813418545646037,Low,3.25,High
+1764,Research & Development,Research Scientist,2718,32,No,7,Non-Travel,No,33.65922255732682,Low,2.5,Medium
+1766,Research & Development,Healthcare Representative,5811,38,Yes,1,Travel_Rarely,No,76.58734262051799,High,2.5,Medium
+1767,Research & Development,Research Scientist,2437,43,Yes,1,Travel_Frequently,Yes,84.21097228206233,High,2.75,Medium
+1768,Research & Development,Laboratory Technician,2766,42,No,5,Travel_Rarely,No,40.41421322227009,Medium,2.25,Low
+1770,Research & Development,Research Director,19038,55,No,1,Travel_Rarely,No,30.9924122744028,Low,2.25,Low
+1771,Research & Development,Research Scientist,3055,33,No,9,Non-Travel,No,31.397386184116044,Low,2.75,Medium
+1772,Research & Development,Laboratory Technician,2289,41,No,5,Travel_Rarely,No,39.223993489396335,Medium,2.5,Medium
+1774,Sales,Sales Executive,4001,34,Yes,15,Non-Travel,No,56.515630236009386,Medium,3.25,High
+1775,Research & Development,Manufacturing Director,12965,53,Yes,3,Non-Travel,No,59.8055914596199,Medium,2.0,Low
+1778,Human Resources,Human Resources,3539,43,No,9,Travel_Rarely,No,33.94202690411222,Low,3.0,Medium
+1779,Sales,Sales Executive,6029,34,No,2,Travel_Rarely,No,39.66398582986261,Medium,3.0,Medium
+1780,Sales,Sales Representative,2679,21,No,1,Travel_Rarely,Yes,50.710565369333146,Medium,2.5,Medium
+1782,Research & Development,Laboratory Technician,3702,38,No,5,Travel_Rarely,No,33.72744027957298,Low,3.0,Medium
+1783,Research & Development,Laboratory Technician,2398,22,Yes,1,Travel_Rarely,Yes,81.08049691225048,High,2.5,Medium
+1784,Sales,Sales Executive,5468,31,No,12,Travel_Rarely,No,35.03889606970176,Medium,2.5,Medium
+1786,Research & Development,Manager,13116,51,No,2,Travel_Rarely,No,33.97043898702667,Low,2.5,Medium
+1787,Sales,Sales Executive,4189,37,No,5,Travel_Rarely,No,38.54085882521902,Medium,2.25,Low
+1789,Research & Development,Research Director,19328,46,Yes,2,Travel_Rarely,No,50.33790511752597,Medium,3.25,High
+1790,Research & Development,Healthcare Representative,8321,36,Yes,12,Travel_Rarely,No,59.46479008090383,Medium,2.75,Medium
+1792,Research & Development,Research Scientist,2342,44,Yes,5,Travel_Frequently,Yes,74.15421992436211,High,2.5,Medium
+1794,Human Resources,Human Resources,4071,37,No,10,Travel_Rarely,No,36.8780219254153,Medium,2.5,Medium
+1797,Sales,Sales Executive,5813,35,Yes,10,Travel_Rarely,Yes,59.13016420125425,Medium,3.25,High
+1798,Research & Development,Research Scientist,3143,33,No,10,Travel_Rarely,No,34.46335391833023,Low,3.0,Medium
+1799,Research & Development,Research Scientist,2044,28,No,5,Travel_Rarely,No,32.273804394657475,Low,3.5,High
+1800,Research & Development,Research Director,13464,39,No,4,Travel_Rarely,No,23.875939489683567,Low,3.0,Medium
+1801,Sales,Sales Executive,7991,46,No,2,Non-Travel,No,37.53559289578247,Medium,2.25,Low
+1802,Research & Development,Laboratory Technician,3377,40,No,4,Travel_Rarely,No,42.609842500837765,Medium,2.25,Low
+1803,Research & Development,Healthcare Representative,5538,42,No,0,Travel_Rarely,No,51.76492412274404,Medium,2.25,Low
+1804,Research & Development,Manufacturing Director,5762,35,No,7,Non-Travel,No,26.015486619752025,Low,3.0,Medium
+1805,Human Resources,Human Resources,2592,38,No,11,Non-Travel,No,35.64328115275983,Medium,2.25,Low
+1807,Research & Development,Laboratory Technician,5346,34,No,7,Travel_Frequently,Yes,40.1995069175164,Medium,2.5,Medium
+1809,Research & Development,Manufacturing Director,4213,37,No,10,Travel_Rarely,Yes,38.50926324859974,Medium,2.25,Low
+1812,Sales,Sales Executive,4127,39,No,2,Travel_Frequently,No,45.3497534587582,Medium,3.25,High
+1813,Research & Development,Research Scientist,2438,43,No,3,Non-Travel,No,41.84601943606683,Medium,2.25,Low
+1814,Research & Development,Healthcare Representative,6870,41,No,3,Travel_Rarely,No,41.01136962037436,Medium,2.25,Low
+1815,Sales,Sales Executive,10447,41,Yes,22,Travel_Rarely,No,53.029584949016225,Medium,3.25,High
+1816,Research & Development,Manufacturing Director,9667,30,No,7,Travel_Rarely,No,29.51098664368807,Low,2.5,Medium
+1818,Human Resources,Human Resources,2148,26,Yes,5,Travel_Rarely,Yes,65.77325386567094,High,3.0,Medium
+1821,Research & Development,Healthcare Representative,8926,46,No,9,Travel_Rarely,Yes,25.031954617262674,Low,3.25,High
+1822,Research & Development,Healthcare Representative,6513,40,No,5,Travel_Rarely,No,28.208626549858778,Low,3.25,High
+1823,Sales,Sales Executive,6799,34,No,10,Travel_Rarely,No,29.65029441332759,Low,3.0,Medium
+1824,Sales,Manager,16291,58,No,16,Non-Travel,No,17.608789314950453,Low,2.25,Low
+1826,Research & Development,Laboratory Technician,2705,35,No,5,Travel_Rarely,No,38.6763368279956,Medium,2.5,Medium
+1827,Research & Development,Manufacturing Director,10333,47,Yes,22,Travel_Rarely,No,58.63420939250324,Medium,2.5,Medium
+1829,Research & Development,Healthcare Representative,4448,40,No,7,Travel_Rarely,No,38.19988989420269,Medium,2.25,Low
+1830,Research & Development,Research Scientist,6854,54,No,7,Travel_Rarely,No,27.75970606539327,Low,3.25,High
+1833,Sales,Sales Executive,9637,31,No,3,Travel_Frequently,No,44.18684475082579,Medium,2.0,Low
+1834,Research & Development,Research Scientist,3591,28,No,3,Travel_Rarely,No,43.509933457800756,Medium,2.5,Medium
+1835,Sales,Sales Representative,5405,38,Yes,4,Travel_Rarely,No,69.94001627650917,High,2.25,Low
+1836,Sales,Sales Executive,4684,26,No,5,Travel_Rarely,No,30.616472784719228,Low,3.25,High
+1837,Research & Development,Research Director,15787,58,Yes,2,Travel_Frequently,No,65.45411460577337,High,2.5,Medium
+1839,Research & Development,Research Scientist,1514,18,No,0,Non-Travel,No,52.06244913590885,Medium,2.25,Low
+1842,Human Resources,Human Resources,2956,31,No,1,Travel_Rarely,Yes,46.709536119488725,Medium,3.0,Medium
+1844,Human Resources,Human Resources,2335,29,Yes,2,Travel_Rarely,Yes,83.61798075542151,High,1.75,Low
+1845,Sales,Sales Executive,5154,45,No,8,Non-Travel,No,24.99772607592513,Low,3.25,High
+1847,Research & Development,Research Scientist,6962,36,Yes,1,Travel_Rarely,No,71.43570778878836,High,3.0,Medium
+1849,Sales,Sales Executive,5675,43,No,7,Travel_Frequently,No,37.94820240317871,Medium,2.75,Medium
+1850,Research & Development,Laboratory Technician,2379,27,Yes,5,Travel_Frequently,No,68.6509646225286,High,3.25,High
+1852,Research & Development,Laboratory Technician,3812,29,No,11,Travel_Frequently,No,33.12808176552252,Low,3.75,High
+1853,Sales,Sales Executive,4648,32,No,0,Travel_Frequently,No,47.0275025132845,Medium,3.75,High
+1854,Research & Development,Research Scientist,2936,42,No,6,Non-Travel,No,31.554047584853272,Low,2.75,Medium
+1856,Research & Development,Laboratory Technician,2105,47,No,2,Travel_Rarely,No,46.648044425295616,Medium,2.75,Medium
+1857,Research & Development,Manufacturing Director,8578,46,No,9,Travel_Rarely,No,25.490090478242138,Low,3.25,High
+1858,Human Resources,Human Resources,2706,28,No,3,Non-Travel,No,34.22047489109101,Low,3.25,High
+1859,Research & Development,Healthcare Representative,6384,29,No,7,Travel_Rarely,No,32.01481641055101,Low,2.75,Medium
+1860,Research & Development,Laboratory Technician,3968,42,No,0,Travel_Rarely,No,46.559074153860884,Medium,3.25,High
+1862,Sales,Sales Executive,9907,32,Yes,2,Travel_Rarely,Yes,70.01321269567715,High,2.25,Low
+1863,Sales,Sales Executive,13225,46,No,19,Travel_Rarely,No,26.645124228062617,Low,2.25,Low
+1864,Sales,Sales Representative,3540,27,No,9,Travel_Rarely,No,37.577074058116715,Medium,2.5,Medium
+1865,Human Resources,Human Resources,2804,29,No,1,Travel_Rarely,No,48.72782325625928,Medium,2.75,Medium
+1866,Research & Development,Manager,19392,43,No,16,Travel_Rarely,No,18.526377519268518,Low,2.25,Low
+1867,Research & Development,Research Director,19665,48,No,22,Travel_Rarely,No,14.530614198860647,Low,2.75,Medium
+1868,Research & Development,Research Scientist,2439,29,Yes,1,Travel_Frequently,Yes,82.39015749916224,High,3.0,Medium
+1869,Sales,Sales Executive,7314,46,No,8,Travel_Rarely,Yes,30.79048781655417,Low,2.75,Medium
+1870,Research & Development,Research Scientist,4774,27,No,7,Travel_Frequently,No,42.77071664512423,Medium,2.25,Low
+1871,Research & Development,Research Scientist,3902,39,No,2,Travel_Rarely,No,38.82778017138207,Medium,3.5,High
+1873,Research & Development,Research Scientist,2662,55,No,5,Travel_Rarely,No,35.09658193307483,Medium,3.0,Medium
+1875,Sales,Sales Representative,2856,28,No,1,Travel_Rarely,No,50.477547991766,Medium,2.5,Medium
+1876,Sales,Sales Representative,1081,30,No,1,Travel_Rarely,Yes,50.99612236105128,Medium,2.75,Medium
+1878,Research & Development,Research Scientist,2472,22,Yes,1,Travel_Rarely,Yes,77.34671358131074,High,3.0,Medium
+1880,Sales,Sales Executive,5673,36,Yes,10,Travel_Rarely,No,64.7690171860788,Medium,2.5,Medium
+1881,Research & Development,Laboratory Technician,4197,31,No,10,Travel_Rarely,No,34.89396332998229,Low,2.75,Medium
+1882,Sales,Sales Executive,9713,34,Yes,5,Travel_Rarely,No,53.99588300062235,Medium,3.25,High
+1883,Research & Development,Laboratory Technician,2062,29,No,3,Travel_Rarely,No,43.704653166738474,Medium,2.75,Medium
+1885,Research & Development,Research Scientist,4284,37,Yes,5,Travel_Rarely,No,64.77942936473742,Medium,2.75,Medium
+1886,Research & Development,Manufacturing Director,4788,35,Yes,3,Travel_Rarely,No,70.11592225573268,High,2.75,Medium
+1888,Research & Development,Manufacturing Director,5906,45,No,9,Travel_Rarely,No,34.46227679640002,Low,2.5,Medium
+1890,Human Resources,Human Resources,3886,36,No,10,Travel_Frequently,No,42.12157116185553,Medium,2.5,Medium
+1892,Research & Development,Manager,16823,40,No,19,Travel_Rarely,No,23.72660251807171,Low,2.0,Low
+1893,Research & Development,Research Scientist,2933,26,Yes,1,Travel_Rarely,No,82.19436066829434,High,2.25,Low
+1898,Sales,Sales Executive,6500,27,No,8,Travel_Rarely,No,33.68028627507301,Low,2.5,Medium
+1900,Research & Development,Manager,17174,48,No,22,Travel_Frequently,No,17.35542630092393,Low,3.5,High
+1903,Research & Development,Healthcare Representative,5033,44,No,2,Travel_Rarely,No,44.61156589592609,Medium,2.5,Medium
+1905,Research & Development,Research Scientist,2307,34,Yes,5,Non-Travel,Yes,66.0184786251137,High,2.25,Low
+1907,Research & Development,Laboratory Technician,2587,56,No,4,Travel_Rarely,Yes,40.01349992819187,Medium,2.75,Medium
+1908,Sales,Sales Executive,5507,36,No,4,Travel_Rarely,No,41.62391689405907,Medium,2.0,Low
+1909,Sales,Sales Executive,4393,41,No,5,Travel_Rarely,No,34.63593278759156,Low,2.75,Medium
+1911,Research & Development,Research Director,13348,42,No,13,Travel_Rarely,No,22.846833261525205,Low,2.75,Medium
+1912,Sales,Sales Executive,6583,31,Yes,5,Travel_Rarely,No,58.11647278471923,Medium,3.25,High
+1915,Sales,Sales Executive,8103,34,Yes,4,Travel_Rarely,No,60.93360141701375,Medium,3.0,Medium
+1916,Research & Development,Laboratory Technician,3978,31,No,2,Travel_Rarely,No,46.000454784814984,Medium,2.5,Medium
+1918,Research & Development,Laboratory Technician,2544,26,No,7,Travel_Frequently,No,36.61556321508929,Medium,3.5,High
+1922,Research & Development,Healthcare Representative,5399,45,No,4,Travel_Frequently,No,41.31155153430035,Medium,2.75,Medium
+1924,Sales,Sales Executive,5487,33,No,10,Travel_Rarely,No,35.013882904878166,Medium,2.5,Medium
+1927,Sales,Sales Executive,6834,28,Yes,7,Travel_Frequently,No,64.60421753075781,Medium,3.0,Medium
+1928,Sales,Sales Representative,1091,29,No,1,Travel_Frequently,Yes,55.98295753745991,Medium,2.75,Medium
+1929,Sales,Sales Executive,5736,39,No,3,Non-Travel,No,39.322442433816846,Medium,2.0,Low
+1931,Research & Development,Research Scientist,2226,27,No,5,Travel_Rarely,No,41.12511369620375,Medium,2.25,Low
+1932,Research & Development,Research Scientist,5747,34,Yes,15,Travel_Frequently,No,66.03523385513907,High,3.0,Medium
+1933,Sales,Sales Executive,9854,28,Yes,2,Travel_Rarely,Yes,62.81025898798411,Medium,3.25,High
+1934,Research & Development,Research Scientist,5467,47,No,8,Non-Travel,No,26.40384891569726,Low,3.0,Medium
+1935,Sales,Sales Executive,5380,56,No,0,Travel_Rarely,No,50.15474651730577,Medium,2.5,Medium
+1936,Research & Development,Manufacturing Director,5151,39,No,10,Travel_Rarely,No,39.092584613911626,Medium,2.0,Low
+1937,Research & Development,Research Scientist,2133,38,Yes,20,Travel_Frequently,No,72.6111829192398,High,2.75,Medium
+1938,Sales,Manager,17875,58,Yes,1,Travel_Rarely,No,55.25075398535115,Medium,3.25,High
+1939,Research & Development,Research Scientist,2432,32,Yes,4,Travel_Frequently,Yes,75.21755469385802,High,2.75,Medium
+1940,Research & Development,Research Scientist,4771,38,No,5,Travel_Rarely,No,30.50193881947437,Low,3.25,High
+1941,Research & Development,Research Director,19161,49,No,5,Travel_Frequently,No,18.375939489683567,Low,3.0,Medium
+1943,Sales,Sales Executive,5087,42,Yes,0,Travel_Rarely,No,76.9041122121691,High,3.0,Medium
+1944,Human Resources,Human Resources,2863,27,No,1,Travel_Frequently,Yes,59.104696251615685,Medium,2.0,Low
+1945,Sales,Sales Executive,5561,35,No,5,Travel_Rarely,No,40.37100866484753,Medium,1.75,Low
+1947,Research & Development,Research Scientist,2144,28,No,5,Non-Travel,No,32.59670161328929,Low,2.75,Medium
+1948,Research & Development,Research Scientist,3065,31,Yes,4,Non-Travel,No,64.38422136052469,Medium,2.75,Medium
+1949,Research & Development,Laboratory Technician,2810,36,No,5,Non-Travel,No,33.53810618028628,Low,2.5,Medium
+1950,Sales,Sales Executive,9888,34,No,14,Travel_Rarely,No,29.220044042318925,Low,2.5,Medium
+1951,Sales,Sales Executive,8628,34,No,8,Travel_Rarely,No,27.24244817846714,Low,3.0,Medium
+1952,Research & Development,Laboratory Technician,2867,26,No,7,Travel_Rarely,No,40.28124850399732,Medium,2.25,Low
+1954,Research & Development,Healthcare Representative,5373,29,No,5,Travel_Rarely,No,40.61850734836517,Medium,1.75,Low
+1955,Research & Development,Healthcare Representative,6667,32,No,5,Non-Travel,No,23.005888266551775,Low,3.25,High
+1956,Research & Development,Research Scientist,5003,31,No,10,Travel_Frequently,No,42.46924218488199,Medium,2.25,Low
+1960,Research & Development,Laboratory Technician,2367,28,No,4,Travel_Rarely,Yes,40.30312604720188,Medium,2.75,Medium
+1961,Sales,Sales Representative,2858,38,No,1,Travel_Rarely,No,57.747642299775,Medium,1.5,Disengaged
+1962,Sales,Sales Executive,5204,35,Yes,10,Travel_Rarely,No,59.931901957968314,Medium,3.25,High
+1965,Sales,Sales Executive,4105,27,No,7,Travel_Rarely,No,29.56053425247738,Low,3.5,High
+1966,Research & Development,Manufacturing Director,9679,32,No,1,Travel_Rarely,No,36.04064340083297,Medium,3.25,High
+1967,Sales,Sales Executive,5617,31,Yes,10,Travel_Frequently,Yes,68.02455838000861,High,2.75,Medium
+1968,Sales,Sales Executive,10448,53,Yes,2,Travel_Rarely,Yes,72.937359375748,High,1.75,Low
+1969,Research & Development,Research Scientist,2897,54,No,4,Travel_Rarely,No,43.24175403322323,Medium,2.25,Low
+1970,Research & Development,Healthcare Representative,5968,33,No,9,Travel_Frequently,No,33.92610943558811,Low,3.25,High
+1971,Research & Development,Healthcare Representative,7510,43,No,10,Travel_Rarely,No,32.350639092345254,Low,2.5,Medium
+1972,Human Resources,Human Resources,2991,38,Yes,6,Travel_Frequently,No,69.66345923691895,High,3.0,Medium
+1973,Human Resources,Manager,19636,55,Yes,10,Travel_Rarely,No,42.750610369093785,Medium,3.0,Medium
+1974,Research & Development,Laboratory Technician,1129,31,Yes,1,Travel_Rarely,No,79.11474938963092,High,3.0,Medium
+1975,Sales,Sales Executive,13341,39,No,20,Travel_Rarely,No,26.4924122744028,Low,2.25,Low
+1976,Research & Development,Research Scientist,4332,42,No,20,Non-Travel,No,27.898056393317063,Low,3.0,Medium
+1979,Research & Development,Research Director,11031,31,No,11,Non-Travel,No,17.26075925128058,Low,3.25,High
+1980,Research & Development,Manufacturing Director,4440,54,Yes,5,Travel_Rarely,No,66.39223993489396,High,2.5,Medium
+1981,Research & Development,Healthcare Representative,4617,24,No,4,Travel_Rarely,No,40.97740437550865,Medium,2.25,Low
+1982,Research & Development,Laboratory Technician,2647,23,No,5,Travel_Rarely,No,29.661783713916417,Low,3.75,High
+1985,Research & Development,Laboratory Technician,6323,40,No,10,Travel_Frequently,No,31.640576379912872,Low,3.5,High
+1986,Sales,Sales Executive,5677,40,No,11,Travel_Rarely,No,34.76375125664226,Low,2.5,Medium
+1987,Human Resources,Human Resources,2187,25,No,2,Travel_Rarely,No,46.540092871846426,Medium,2.75,Medium
+1989,Research & Development,Laboratory Technician,3748,30,No,12,Travel_Rarely,No,35.485063909234526,Medium,2.75,Medium
+1992,Research & Development,Laboratory Technician,3977,25,Yes,2,Travel_Rarely,No,72.36540763081048,High,3.0,Medium
+1993,Research & Development,Healthcare Representative,8633,47,No,17,Travel_Rarely,No,30.87222940303509,Low,2.5,Medium
+1994,Research & Development,Laboratory Technician,2008,33,No,1,Non-Travel,No,48.412106850495476,Medium,2.25,Low
+1995,Sales,Sales Executive,4440,38,No,15,Travel_Rarely,No,32.75587629853033,Low,3.0,Medium
+1996,Sales,Sales Representative,3067,31,No,2,Travel_Rarely,No,47.19977021398823,Medium,2.5,Medium
+1997,Research & Development,Manufacturing Director,5321,38,No,8,Travel_Frequently,No,42.050600794676626,Medium,2.25,Low
+1998,Research & Development,Research Scientist,5410,42,Yes,4,Travel_Rarely,No,68.11525204653167,High,2.5,Medium
+1999,Research & Development,Research Scientist,2782,41,No,5,Travel_Rarely,No,31.302240413614825,Low,3.5,High
+2000,Research & Development,Research Director,11957,47,No,13,Non-Travel,No,23.314423859447558,Low,2.25,Low
+2003,Research & Development,Laboratory Technician,2660,35,Yes,2,Travel_Rarely,No,72.28103307961128,High,3.25,High
+2007,Research & Development,Research Scientist,3375,22,No,3,Travel_Rarely,No,36.52156637464694,Medium,3.5,High
+2008,Research & Development,Research Scientist,5098,35,No,10,Travel_Rarely,No,33.707812724400405,Low,2.75,Medium
+2009,Research & Development,Healthcare Representative,4878,33,Yes,9,Travel_Rarely,No,62.179257025228594,Medium,3.0,Medium
+2010,Research & Development,Laboratory Technician,2837,32,No,6,Travel_Rarely,No,38.50256115658959,Medium,2.5,Medium
+2012,Research & Development,Laboratory Technician,2406,40,No,1,Travel_Rarely,No,51.06996505337737,Medium,2.5,Medium
+2013,Sales,Sales Representative,2269,32,No,2,Travel_Rarely,No,50.06850495476088,Medium,2.25,Low
+2014,Research & Development,Research Scientist,4108,39,No,7,Travel_Rarely,No,35.011130259945425,Medium,2.75,Medium
+2015,Research & Development,Research Director,13206,38,No,18,Travel_Rarely,No,26.67013739288621,Low,2.25,Low
+2016,Sales,Sales Executive,10422,32,No,14,Travel_Rarely,No,23.062497007994637,Low,3.25,High
+2017,Research & Development,Research Director,13744,37,Yes,16,Travel_Rarely,No,46.87096079276174,Medium,3.5,High
+2018,Sales,Sales Executive,4907,25,Yes,5,Travel_Rarely,No,67.5956244913591,High,2.25,Low
+2019,Sales,Sales Representative,3482,52,No,9,Non-Travel,No,32.65343003494662,Low,2.5,Medium
+2020,Research & Development,Research Scientist,2436,44,Yes,4,Travel_Rarely,No,68.39410694623966,High,3.0,Medium
+2021,Sales,Sales Representative,2380,21,Yes,2,Travel_Rarely,No,78.10419359471493,High,2.5,Medium
+2022,Research & Development,Manager,19431,39,No,6,Non-Travel,No,6.202307434534923,Low,3.25,High
+2023,Sales,Sales Representative,1790,23,No,1,Travel_Frequently,Yes,56.88091818660539,Medium,2.5,Medium
+2024,Sales,Sales Executive,7644,36,No,9,Travel_Rarely,No,32.17423045622098,Low,2.5,Medium
+2025,Research & Development,Manufacturing Director,5131,36,No,4,Travel_Frequently,No,39.84618698836708,Medium,3.0,Medium
+2026,Research & Development,Healthcare Representative,6306,56,No,13,Non-Travel,No,27.11750203456365,Low,2.75,Medium
+2027,Research & Development,Research Scientist,4787,29,Yes,2,Travel_Rarely,Yes,71.29905691991,High,3.0,Medium
+2031,Research & Development,Manager,18880,42,No,22,Travel_Rarely,No,19.20041648714635,Low,2.25,Low
+2032,Research & Development,Laboratory Technician,2339,56,No,10,Travel_Rarely,Yes,37.3399875532577,Medium,2.75,Medium
+2034,Research & Development,Manufacturing Director,13570,41,No,20,Travel_Rarely,No,28.009119632342383,Low,2.0,Low
+2035,Sales,Sales Executive,6712,34,No,8,Travel_Rarely,No,29.764828378572457,Low,3.0,Medium
+2036,Sales,Sales Executive,5406,36,No,15,Non-Travel,No,28.302336157786396,Low,2.75,Medium
+2037,Sales,Sales Executive,8938,41,No,5,Travel_Rarely,No,30.470702283498497,Low,2.5,Medium
+2038,Research & Development,Research Scientist,2439,32,No,4,Travel_Rarely,No,40.20833931734406,Medium,2.75,Medium
+2040,Human Resources,Human Resources,8837,35,Yes,9,Travel_Rarely,No,55.14912154722582,Medium,3.25,High
+2041,Sales,Sales Executive,5343,38,No,10,Travel_Rarely,No,33.385274546411985,Low,2.75,Medium
+2044,Sales,Sales Executive,6728,50,No,6,Travel_Frequently,Yes,36.56194647900809,Medium,2.75,Medium
+2045,Sales,Sales Executive,6652,36,No,6,Travel_Rarely,No,33.480180956484276,Low,2.5,Medium
+2046,Sales,Sales Executive,4850,45,No,5,Travel_Rarely,No,30.39793671310259,Low,3.25,High
+2048,Research & Development,Research Scientist,2809,40,No,2,Travel_Rarely,No,45.721240844463594,Medium,2.75,Medium
+2049,Research & Development,Healthcare Representative,5689,35,Yes,10,Travel_Frequently,No,64.29340801378716,Medium,3.25,High
+2051,Research & Development,Research Scientist,2001,40,No,5,Travel_Rarely,No,35.96677677246397,Medium,3.0,Medium
+2052,Research & Development,Research Scientist,2977,35,No,4,Travel_Rarely,No,39.50007180812868,Medium,2.75,Medium
+2053,Research & Development,Laboratory Technician,4025,29,Yes,4,Travel_Rarely,No,68.12039829575376,High,2.75,Medium
+2054,Research & Development,Research Scientist,3785,29,No,5,Travel_Rarely,No,40.890899516491935,Medium,2.0,Low
+2055,Sales,Sales Executive,10854,50,Yes,3,Travel_Rarely,Yes,63.94832208339318,Medium,2.5,Medium
+2056,Sales,Sales Executive,12031,39,No,20,Travel_Rarely,No,26.39882234668965,Low,2.5,Medium
+2057,Research & Development,Manufacturing Director,9936,31,No,9,Non-Travel,No,25.9750347072622,Low,2.25,Low
+2060,Sales,Sales Representative,2966,26,No,4,Travel_Rarely,No,37.696371295897364,Medium,3.0,Medium
+2061,Research & Development,Laboratory Technician,2571,36,No,5,Travel_Frequently,No,36.580018191392604,Medium,3.5,High
+2062,Research & Development,Healthcare Representative,9991,39,No,7,Travel_Rarely,No,29.084446359327877,Low,2.5,Medium
+2064,Research & Development,Manufacturing Director,6142,27,Yes,6,Travel_Rarely,No,62.333405141462016,Medium,2.75,Medium
+2065,Sales,Sales Executive,5390,49,No,9,Travel_Frequently,No,40.1415816937144,Medium,2.5,Medium
+2068,Research & Development,Laboratory Technician,4404,34,No,4,Travel_Rarely,No,33.98508784527742,Low,3.25,High

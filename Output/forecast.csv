@@ -1,0 +1,37 @@
+Department,Month,Current_Headcount,Projected_Cum_Loss,Remaining_Headcount,Monthly_Cost_INR,Annual_Attrition_Pct
+Human Resources,1,63,1,62,500000,19.0
+Human Resources,2,63,2,61,1000000,19.0
+Human Resources,3,63,3,60,1500000,19.0
+Human Resources,4,63,4,59,2000000,19.0
+Human Resources,5,63,5,58,2500000,19.0
+Human Resources,6,63,6,57,3000000,19.0
+Human Resources,7,63,7,56,3500000,19.0
+Human Resources,8,63,8,55,4000000,19.0
+Human Resources,9,63,9,54,4500000,19.0
+Human Resources,10,63,10,53,5000000,19.0
+Human Resources,11,63,11,52,5500000,19.0
+Human Resources,12,63,12,51,6000000,19.0
+Research & Development,1,961,11,950,5500000,13.8
+Research & Development,2,961,22,939,11000000,13.8
+Research & Development,3,961,33,928,16500000,13.8
+Research & Development,4,961,44,917,22000000,13.8
+Research & Development,5,961,55,906,27500000,13.8
+Research & Development,6,961,66,895,33000000,13.8
+Research & Development,7,961,78,883,39000000,13.8
+Research & Development,8,961,89,872,44500000,13.8
+Research & Development,9,961,100,861,50000000,13.8
+Research & Development,10,961,111,850,55500000,13.8
+Research & Development,11,961,122,839,61000000,13.8
+Research & Development,12,961,133,828,66500000,13.8
+Sales,1,446,8,438,4000000,20.6
+Sales,2,446,15,431,7500000,20.6
+Sales,3,446,23,423,11500000,20.6
+Sales,4,446,31,415,15500000,20.6
+Sales,5,446,38,408,19000000,20.6
+Sales,6,446,46,400,23000000,20.6
+Sales,7,446,54,392,27000000,20.6
+Sales,8,446,61,385,30500000,20.6
+Sales,9,446,69,377,34500000,20.6
+Sales,10,446,77,369,38500000,20.6
+Sales,11,446,84,362,42000000,20.6
+Sales,12,446,92,354,46000000,20.6
